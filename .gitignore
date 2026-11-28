@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+# Editor: arquivos pesados não vão para o Git
+meu-editor/_tecnico/*.bin
+meu-editor/_tecnico/hyperframes/node_modules/
