@@ -1,0 +1,488 @@
+1
+00:00:00,000 --> 00:00:03,960
+ Você já deve ter visto vários desses vídeos editados com inteligência artificial.
+
+2
+00:00:04,240 --> 00:00:08,880
+ Eles fazem muito sucesso, tem animações, legendas, efeitos sonoros e várias outras coisas.
+
+3
+00:00:09,120 --> 00:00:11,280
+ E o melhor, eles fazem com que você ganhe muito tempo.
+
+4
+00:00:11,400 --> 00:00:15,960
+ Pois é, muita gente mostra os resultados que eles têm editando vídeos com inteligência artificial,
+
+5
+00:00:16,120 --> 00:00:21,360
+ mas poucos realmente te mostram como que você pode fazer isso aí, utilizando o seu computador.
+
+6
+00:00:21,520 --> 00:00:25,060
+ Então no vídeo de hoje eu quero te mostrar exatamente tudo que você vai precisar
+
+7
+00:00:25,060 --> 00:00:28,120
+ para editar os seus vídeos ou os vídeos dos seus clientes
+
+8
+00:00:28,120 --> 00:00:31,320
+ e até poder fazer uma graninha utilizando a inteligência artificial.
+
+9
+00:00:31,480 --> 00:00:35,220
+ Pode ser o Claude ou o Codex, tanto faz. O processo é o mesmo.
+
+10
+00:00:35,400 --> 00:00:40,640
+ Eu vou te mostrar quais são todas as ferramentas gratuitas e como você vai poder configurar todas elas.
+
+11
+00:00:40,920 --> 00:00:45,040
+ Eu vou disponibilizar um passo a passo completo e todos os prompts que você precisa
+
+12
+00:00:45,040 --> 00:00:48,140
+ para poder começar a editar os seus vídeos com inteligência artificial.
+
+13
+00:00:48,320 --> 00:00:52,840
+ Eu prometo que vai ser super simples e você vai conseguir começar a editar os seus vídeos hoje mesmo.
+
+14
+00:00:52,960 --> 00:00:53,540
+ Então bora lá.
+
+15
+00:00:53,720 --> 00:00:57,400
+ Bom, antes de começar, deixa eu te explicar rapidinho como tudo isso funciona.
+
+16
+00:00:57,400 --> 00:00:59,720
+ Imagina só que você acabou de gravar um vídeo.
+
+17
+00:01:00,120 --> 00:01:05,780
+ Normalmente você precisa abrir um editor, colocar sua gravação lá dentro, procurar por todas as pausas,
+
+18
+00:01:05,900 --> 00:01:10,320
+ todos os erros, fazer todos os cortes, colocar todas as legendas, tudo isso de forma manual.
+
+19
+00:01:10,500 --> 00:01:13,480
+ E olha, dependendo do vídeo, pode demorar um tempão.
+
+20
+00:01:13,640 --> 00:01:18,320
+ Só que agora a gente pode pedir para a inteligência artificial fazer boa parte desse processo.
+
+21
+00:01:18,480 --> 00:01:21,720
+ Mas para que isso funcione, nós vamos precisar utilizar algumas ferramentas.
+
+22
+00:01:21,880 --> 00:01:24,760
+ A primeira é uma ferramenta para poder ouvir o seu vídeo.
+
+23
+00:01:24,760 --> 00:01:27,380
+ Ela vai transformar tudo o que você falou em texto.
+
+24
+00:01:27,600 --> 00:01:32,320
+ Assim a inteligência artificial vai poder entender o que está acontecendo durante o vídeo.
+
+25
+00:01:32,480 --> 00:01:36,180
+ Ela vai ajudar o Claude ou o Codex a identificar quando tem pausas,
+
+26
+00:01:36,560 --> 00:01:39,960
+ quando que você cometeu um erro, se você repetiu alguma frase ou não,
+
+27
+00:01:40,200 --> 00:01:42,560
+ e partes que provavelmente precisam ser cortadas.
+
+28
+00:01:42,760 --> 00:01:46,460
+ Depois nós vamos precisar de uma ferramenta para poder fazer exatamente esses cortes.
+
+29
+00:01:46,660 --> 00:01:51,320
+ Além dessas que eu mencionei, você também precisa de uma ferramenta para poder colocar as animações,
+
+30
+00:01:51,440 --> 00:01:55,100
+ os textos que aparecem no vídeo que você vai editar com inteligência artificial.
+
+31
+00:01:55,260 --> 00:02:01,840
+ E essa mesma ferramenta vai te ajudar a colocar elementos gráficos, outros vídeos, texto atrás e muitas outras coisas.
+
+32
+00:02:02,080 --> 00:02:06,500
+ Além de tudo isso, você vai precisar de uma ferramenta para coordenar todas as outras.
+
+33
+00:02:06,600 --> 00:02:07,660
+ É como se fosse o diretor.
+
+34
+00:02:07,860 --> 00:02:10,460
+ E aí que entra o Claude ou o Codex.
+
+35
+00:02:10,660 --> 00:02:15,540
+ Você vai explicar exatamente o que você precisa e ele vai lá e vai fazer tudo isso para você.
+
+36
+00:02:15,760 --> 00:02:20,480
+ As ferramentas que eu mencionei são o whisper.cpp, que vai ouvir tudo e transcrever o seu vídeo.
+
+37
+00:02:20,640 --> 00:02:22,860
+ A outra é o FFmpeg.
+
+38
+00:02:23,160 --> 00:02:27,380
+ Essa ferramenta vai trabalhar fazendo os cortes e vai processar o vídeo para você.
+
+39
+00:02:27,600 --> 00:02:30,340
+ E para as animações, nós vamos utilizar o HyperFrames.
+
+40
+00:02:30,540 --> 00:02:32,820
+ Todas as ferramentas que eu falei são grátis,
+
+41
+00:02:33,180 --> 00:02:36,880
+ mas você vai precisar ter um plano do Claude ou do Codex compatível.
+
+42
+00:02:36,880 --> 00:02:42,060
+ Mas só o tempo que você vai economizar editando os seus vídeos vai valer muito a pena, acredita em mim.
+
+43
+00:02:42,160 --> 00:02:45,120
+ Tá, mas calma que você não vai precisar instalar cada uma dessas ferramentas
+
+44
+00:02:45,120 --> 00:02:46,260
+ de forma manual, não.
+
+45
+00:02:46,360 --> 00:02:49,360
+ Nós vamos pedir para a inteligência artificial fazer isso para a gente.
+
+46
+00:02:49,560 --> 00:02:54,100
+ Depois que você baixou para o seu computador o aplicativo do Claude ou do Codex,
+
+47
+00:02:54,280 --> 00:02:57,940
+ eu uso o Claude, mas você pode utilizar o Codex também, funciona da mesma forma.
+
+48
+00:02:58,220 --> 00:03:02,860
+ Você vai pegar aqui no primeiro link da descrição todas as instruções que você precisa
+
+49
+00:03:02,860 --> 00:03:06,860
+ que estão lá dentro da minha comunidade grátis e o passo a passo vai ter um prompt lá
+
+50
+00:03:06,860 --> 00:03:10,360
+ que você vai utilizar para poder direcionar a inteligência artificial.
+
+51
+00:03:10,560 --> 00:03:13,820
+ No caso do Claude, você abre e clica lá na parte de Code,
+
+52
+00:03:14,080 --> 00:03:15,380
+ porque é lá que nós vamos utilizar.
+
+53
+00:03:15,380 --> 00:03:18,020
+ E aí lá que você vai colocar o prompt.
+
+54
+00:03:18,260 --> 00:03:23,280
+ Esse prompt vai direcionar o Claude a fazer o download de todas essas ferramentas grátis
+
+55
+00:03:23,280 --> 00:03:27,500
+ e também verificar se talvez o seu computador já não tenha uma dessas ferramentas.
+
+56
+00:03:27,700 --> 00:03:31,680
+ Ali dentro do Claude Code vai ter também um botãozinho para você selecionar uma pasta.
+
+57
+00:03:31,940 --> 00:03:35,860
+ Eu recomendo que você selecione uma pasta local e coloque o nome que você quiser.
+
+58
+00:03:36,080 --> 00:03:40,880
+ Assim, o Claude pode pegar esse prompt e criar todas as pastas dentro dessa aí.
+
+59
+00:03:41,020 --> 00:03:41,720
+ É super simples.
+
+60
+00:03:42,020 --> 00:03:49,420
+ Depois que você fez tudo isso, colocou o seu prompt, ele vai confirmar se foi ou não instaladas todas as ferramentas.
+
+61
+00:03:49,800 --> 00:03:52,020
+ Talvez vai te pedir por algumas permissões.
+
+62
+00:03:52,220 --> 00:03:53,320
+ Você vai permitir ali.
+
+63
+00:03:53,540 --> 00:03:57,380
+ E se você tiver qualquer dúvida, você pode perguntar também para o próprio Claude ou para o Codex.
+
+64
+00:03:57,600 --> 00:04:03,400
+ Depois que tudo estiver configurado e instalado, a gente já pode começar a editar os nossos vídeos.
+
+65
+00:04:03,720 --> 00:04:09,280
+ O Claude vai ter criado aí algumas pastinhas onde você vai poder colocar vídeos de inspiração,
+
+66
+00:04:09,360 --> 00:04:11,280
+ vai poder colocar os seus efeitos sonoros, enfim.
+
+67
+00:04:11,400 --> 00:04:14,000
+ E vai poder ir criando ali o seu próprio estilo.
+
+68
+00:04:14,160 --> 00:04:17,040
+ E o mais legal é que você só precisa instalar essas ferramentas uma única vez.
+
+69
+00:04:17,280 --> 00:04:21,980
+ Agora você vai pegar aquele vídeo que você quer editar, pode arrastar direto lá para o chat do Claude
+
+70
+00:04:21,980 --> 00:04:27,980
+ ou pode colocar dentro de uma das pastinhas ali que você criou e dizer para o Claude onde está esse vídeo.
+
+71
+00:04:28,120 --> 00:04:30,880
+ Você já está começando a editar o seu vídeo com inteligência artificial.
+
+72
+00:04:31,140 --> 00:04:35,280
+ Pode ser um vídeo seu falando, pode ser uma videoaula, enfim, independente do que for.
+
+73
+00:04:35,280 --> 00:04:41,300
+ Agora também você vai começar a treinar o Claude para poder entender o estilo de edição que você quer.
+
+74
+00:04:41,520 --> 00:04:43,860
+ Nesse passo a passo vai ter um segundo prompt.
+
+75
+00:04:44,140 --> 00:04:48,420
+ Esse prompt vai orientar a inteligência artificial a analisar o vídeo,
+
+76
+00:04:48,540 --> 00:04:55,260
+ a remover, identificar aí possíveis erros, sugerir aí cortes e preparar uma primeira versão desse seu vídeo.
+
+77
+00:04:55,440 --> 00:04:57,640
+ E aí você deixa a inteligência artificial trabalhar.
+
+78
+00:04:57,840 --> 00:05:00,500
+ Mas não se preocupa não, porque olha, nesse prompt que eu preparei,
+
+79
+00:05:00,500 --> 00:05:06,200
+ ela vai pausar e vai te mostrar todo o plano antes de gerar uma primeira versão para você.
+
+80
+00:05:06,380 --> 00:05:08,660
+ Pode demorar um tempinho, dependendo aí do seu computador.
+
+81
+00:05:08,820 --> 00:05:14,300
+ Para fazer a edição, no caso do Claude, eu recomendo que você utilize o Opus 5.5.
+
+82
+00:05:14,420 --> 00:05:17,840
+ Mas o Sonnet 5.5 também edita muito bem.
+
+83
+00:05:18,200 --> 00:05:22,840
+ Agora se você quiser animações mais avançadas, o Opus com certeza é aí o melhor modelo.
+
+84
+00:05:23,020 --> 00:05:27,880
+ Já no caso do Codex, o modelo do GPT 6.1 Sol também funciona muito bem.
+
+85
+00:05:27,880 --> 00:05:30,780
+ Assim que ela começar a identificar as pausas e tudo mais,
+
+86
+00:05:30,920 --> 00:05:34,200
+ você pode pedir para manter ou remover alguma coisa que você queira.
+
+87
+00:05:34,400 --> 00:05:40,000
+ E você pode inclusive trazer alguma foto, algum vídeo ou até mesmo o link de um site
+
+88
+00:05:40,000 --> 00:05:45,800
+ que você queira que o Claude ou o Codex acesse para poder pegar alguma informação para o vídeo, alguma imagem.
+
+89
+00:05:45,980 --> 00:05:52,040
+ Você também pode pedir para ela colocar legenda, animações, colocar legenda somente no começo, no vídeo inteiro.
+
+90
+00:05:52,040 --> 00:05:56,740
+ Ou até mesmo fazer cortes desse seu vídeo para poder colocar nas redes sociais.
+
+91
+00:05:57,020 --> 00:05:58,420
+ E você não precisa fazer tudo isso de uma vez não.
+
+92
+00:05:58,500 --> 00:06:02,620
+ Você pode ir lá, começar a fazer um pouquinho, depois voltar, abrir o projeto e fazer o que você precisa.
+
+93
+00:06:02,800 --> 00:06:08,620
+ Se você quiser uma edição mais elaborada, você pode pegar um vídeo de exemplo ou fazer alguns screenshots
+
+94
+00:06:08,620 --> 00:06:15,840
+ e trazer isso, colocar lá para o Claude ou para o Codex e pedir para analisar isso e replicar esse estilo no seu vídeo.
+
+95
+00:06:15,980 --> 00:06:19,360
+ Se precisar de alguma coisa, a própria inteligência artificial vai te dizer.
+
+96
+00:06:19,560 --> 00:06:21,520
+ E aqui vem a parte mais interessante.
+
+97
+00:06:21,800 --> 00:06:24,780
+ Conforme você vai editando, você vai encontrar o seu próprio estilo.
+
+98
+00:06:24,960 --> 00:06:30,420
+ E você pode pedir para a própria inteligência artificial transformar esse seu estilo em uma skill.
+
+99
+00:06:30,640 --> 00:06:36,940
+ Assim, toda vez que você quiser editar um vídeo, você simplesmente pede para o Claude ou para o Codex utilizar aquela skill
+
+100
+00:06:36,940 --> 00:06:40,060
+ e ele vai entender que é aquele formato de vídeo que você quer editar.
+
+101
+00:06:40,240 --> 00:06:45,300
+ Uma coisa importante também é sempre ir salvando esses estilos e os elementos que o Claude vai gerando.
+
+102
+00:06:45,400 --> 00:06:50,780
+ Porque dessa forma, ele vai gastar menos e menos tokens na próxima vez que ele for editar o seu vídeo.
+
+103
+00:06:50,880 --> 00:06:56,460
+ Principalmente se for vídeo curto, você coloca somente legenda, algumas animações e usa sempre as mesmas animações e legendas.
+
+104
+00:06:56,460 --> 00:06:59,980
+ O Claude simplesmente vai montar o vídeo para você, sem precisar recriar nada.
+
+105
+00:07:00,060 --> 00:07:05,920
+ Você pode, inclusive, utilizar aqueles vídeos que são feitos com inteligência artificial e editar eles dentro do Claude.
+
+106
+00:07:06,020 --> 00:07:09,600
+ Por exemplo, se você quiser utilizar o HeyGen, eu já utilizei algumas vezes aqui no canal.
+
+107
+00:07:09,740 --> 00:07:13,620
+ Vai ter um link aqui embaixo também para você utilizar e criar aquele seu avatar digital.
+
+108
+00:07:13,880 --> 00:07:20,060
+ E depois, simplesmente levar esse vídeo para a inteligência artificial e pedir para poder fazer a edição e a ilustração do vídeo para você.
+
+109
+00:07:20,200 --> 00:07:20,640
+ E é isso.
+
+110
+00:07:20,800 --> 00:07:23,820
+ Agora você já sabe editar vídeos com inteligência artificial.
+
+111
+00:07:23,820 --> 00:07:26,540
+ Para você pegar todos os prompts, vai ter o primeiro link aqui na descrição.
+
+112
+00:07:26,780 --> 00:07:33,880
+ É só entrar lá na comunidade grátis, pegar e ter acesso aqui a esse site com todos os prompts, todo o passo a passo que você precisa.
+
+113
+00:07:34,160 --> 00:07:35,900
+ É só colocar na sua inteligência artificial.
+
+114
+00:07:36,160 --> 00:07:39,660
+ Existem outras formas de se editar mais avançadas.
+
+115
+00:07:39,960 --> 00:07:43,280
+ Eu posso trazer para você, se você quiser, comenta aqui embaixo para eu poder saber.
+
+116
+00:07:43,400 --> 00:07:46,880
+ Comenta também de onde é que você está assistindo esse vídeo para eu poder te mandar um abraço, tá bom?
+
+117
+00:07:46,880 --> 00:07:55,020
+ Eu recomendo que você vá desenvolvendo o seu próprio estilo, vá assistindo outros vídeos na internet, pegando como exemplos, criando a sua biblioteca de exemplos.
+
+118
+00:07:55,360 --> 00:07:59,980
+ E assim você vai conseguir editar cada vez melhor os seus vídeos com inteligência artificial.
+
+119
+00:08:00,220 --> 00:08:01,080
+ Espero que você tenha gostado.
+
+120
+00:08:01,160 --> 00:08:02,220
+ Te vejo no próximo vídeo.
+
+121
+00:08:02,440 --> 00:08:02,800
+ Até logo.
+
+122
+00:08:03,000 --> 00:08:03,300
+ Tchau, tchau.
+

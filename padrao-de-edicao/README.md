@@ -1,0 +1,12 @@
+# Padrão de edição
+
+Biblioteca de referências estudadas e o padrão de edição que sai delas.
+
+| Ref. | Vídeo | Análise | Padrão |
+|---|---|---|---|
+| 001 | Rob Boliver — "Editar vídeo com Claude" (8:03, 16:9, tutorial) | [REF-001-analise.md](REF-001-analise.md) | [PADRAO-REF-001.md](PADRAO-REF-001.md) |
+
+Transcrições em `transcricoes/`, com os nomes próprios corrigidos.
+Os vídeos de referência **não** ficam no repositório (são de terceiros e pesados).
+
+**Como usar numa edição nova:** ler o padrão, escolher só as técnicas que servem ao vídeo e registrar no plano do corte quais foram usadas e por quê.
