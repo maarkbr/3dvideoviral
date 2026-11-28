@@ -18,9 +18,9 @@ Este manual existe para que ele **não precise pedir a mesma coisa duas vezes**.
 
 1. Nunca mudar o sentido do que o criador disse. Nunca cortar uma ressalva que muda o sentido. Nunca inventar fala, número ou citação. Opinião do criador não vira "fato" na tela.
 2. Se o trecho precisar de contexto, colocar uma pílula curta de contexto no início.
-3. Crédito do criador visível (nome ou @ correto) nos primeiros segundos. Nunca remover marca d'água.
+3. Crédito do criador: **nunca no começo do vídeo** (nada de "breier · corte" na abertura; atrapalha o gancho). O crédito vai na legenda do post (.txt) e, discreto, no respiro final. Nunca remover marca d'água.
 4. Nunca gerar ou alterar o rosto de uma pessoa real com IA (nem na capa).
-5. Música e efeitos só com licença livre para uso comercial (CC0 ou royalty-free documentado em `sons/licencas.md`).
+5. Efeitos sonoros só com licença livre (CC0 ou royalty-free documentado em `sons/licencas.md`). Músicas comerciais (ex.: as "slowed & reverb" que ele deixa em `sons\musicas\`) **não ficam livres de direitos por estarem baixas**: por isso toda entrega tem a versão `_sem-musica` (para ele pôr a música pela biblioteca do próprio app) e a `_com-musica` (prévia). Avisar isso no relatório.
 6. Nunca enviar vídeos de terceiros para o GitHub. Só `.md`, `.srt`, código e configurações.
 
 ## 3. Pastas (`C:\Cortes`)
@@ -85,7 +85,7 @@ Seguir §11.
 ### Fim (últimos 1 a 2 s)
 - Terminar numa frase completa e conclusiva.
 - Depois da última palavra: 0,5 a 0,8 s de respiro, com push-in lento (1,0 para 1,05), legenda saindo com blur e a música continuando.
-- Fechamento discreto: crédito do criador e, se couber, uma pílula curta "segue para mais".
+- Fechamento discreto: crédito pequeno do criador (só aqui, nunca no começo) e, se couber, uma pílula curta "segue para mais".
 - A música resolve: corte no fim de compasso ou fade-out de 0,8 a 1,2 s.
 - Fade final de vídeo (0,3 a 0,5 s) para preto ou para a cor da identidade, e fade de áudio (0,8 s).
 - **Versão `_loop`** (TikTok): sem fade. O último quadro casa com o primeiro e a música emenda no começo.
@@ -95,10 +95,21 @@ Seguir §11.
 - Se houver duas pessoas, alternar o enquadramento para quem fala, ou usar tela dividida.
 - Correção de cor leve e natural. Preservar a aparência do original.
 
+## 5A. Identidade visual: DARK RICO (padrão do canal)
+
+O canal é **dark**: escuro, sóbrio, caro, forte. **Nada de fundo claro**, nada de palco branco, nada de cores aleatórias.
+- **Paleta:** preto profundo #050505, carvão #111214, cinza-grafite #2A2B2E para cartões e pílulas; texto branco quente #F2F0EA e cinza #9A9AA0 para o secundário; **um único acento: dourado/champagne #C9A45C** (brilho suave #E8CF8F).
+- **Vermelho escuro #B3261E** existe só para perda, risco ou erro de verdade (ex.: "−R$ 40 mil", "falência"). Nunca outra cor.
+- **Cor tem significado ou não existe.** Destaque dourado só na palavra que carrega a ideia (número, conceito, promessa). Proibido colorir palavras soltas sem sentido (ex.: "não" em verde). Na dúvida, branco.
+- **Tratamento de imagem:** fundo do vídeo levemente escurecido e dessaturado, pretos profundos (sem esmagar sombras do rosto), vinheta suave, contraste mais alto, grão de filme fino (~3%), pele natural. Clima "noite, foco, ambição".
+- **Elementos:** cartões em vidro escuro (fundo #111214 a 75% + blur + borda 1 px branca a 10%), brilho dourado discreto, linhas finas. Ícones em traço fino branco ou dourado.
+- **Tipografia:** sem serifa pesada (Inter Black / Montserrat ExtraBold) para legenda e números; opcional uma serifa elegante (Playfair Display, licença OFL) só para frases de impacto curtas.
+- Os componentes das REF-001/002 continuam valendo, mas **sempre na versão dark** desta paleta.
+
 ## 6. Legenda
 
 - Usar o estilo aprovado em `marca/identidade.md`. Se ainda não houver, criar 3 estilos, testar 5 s de cada sobre o vídeo, comparar lado a lado e escolher com notas. Depois salvar.
-- Base: fonte forte e muito legível (Inter ExtraBold/Black ou similar com licença livre), **karaokê** (2 a 5 palavras na tela, a palavra falada acende), **1 palavra-chave por frase** em cor de destaque com escala leve (1,0 → 1,06), sombra ou contorno suave para ler em qualquer fundo. Animação de entrada de ~150 ms.
+- Base: fonte forte e muito legível (Inter ExtraBold/Black ou similar com licença livre), **karaokê** (2 a 5 palavras na tela; não faladas em branco a 55%, a falada em branco 100%), **no máximo 1 palavra-chave por frase em dourado** e só se ela carregar a ideia (regra da §5A), escala leve (1,0 → 1,06), sombra escura suave para ler em qualquer fundo. Sem caixa branca atrás da legenda. Animação de entrada de ~150 ms.
 - Tamanho mínimo: altura de letra ~42 px em 1080×1920. Máximo 2 linhas. Quebras inteligentes (nunca separar artigo do substantivo nem número da unidade).
 - Posição: acima da faixa da interface (fora dos 20% de baixo e dos 12% da direita). Quando um gráfico ocupar a área, a legenda sobe. Nunca sobrepor.
 - Sincronia: a palavra acende no máximo 2 quadros antes ou depois do som.
@@ -107,8 +118,9 @@ Seguir §11.
 ## 7. Som
 
 - A voz manda. Limpeza leve (sem mudar o timbre), compressão para estabilizar.
-- **Trilha sempre** (salvo decisão justificada): sem letra, escolhida pelo clima. Tensão/alerta = grave e pulsante, 85 a 100 BPM. Conselho/inspiração = piano ou lo-fi, 70 a 90 BPM. Dinheiro/energia = beat moderno, 100 a 120 BPM.
-- Trilha de −24 a −30 dB abaixo da voz, com **ducking** (abaixa quando ele fala e sobe um pouco nas pausas e no respiro final). Batidas fortes alinhadas com 2 ou 3 momentos visuais.
+- **Trilha sempre**, no clima dark: as músicas que ele deixar em `sons\musicas\` (estilo "slowed & reverb": happy nation slowed, worry ultra slowed, STRUCT slowed, i love u. slowed + reverb e similares). Escolher a que combina com o clima do corte e anotar qual foi.
+- Na versão `_com-musica`: trilha de −20 a −26 dB abaixo da voz (audível, nunca disputando com a fala), com **ducking** (abaixa quando ele fala, sobe um pouco nas pausas e no respiro final). Começar num ponto bonito da música (não no segundo 0 se a intro for vazia) e alinhar o "drop" ou a batida forte com o momento mais forte do corte.
+- Versão `_sem-musica`: mesma mixagem sem a trilha, para ele adicionar a música pelo app.
 - Efeitos sonoros só em eventos visuais importantes (whoosh nas trocas, pop no contador, impacto no carimbo), com volume discreto.
 - Microfade de 5 a 10 ms em cada emenda (sem estalos).
 - Master: **−14 LUFS integrado, pico real ≤ −1 dBTP**.
@@ -140,7 +152,8 @@ Selic, CDI, IPCA, IGP-M, Tesouro Direto, Tesouro IPCA+, CDB, LCI, LCA, FII, ETF,
 ## 10. Entrega
 
 Em `exportados/`:
-- `<nome>.mp4`: versão final (fade); `<nome>_loop.mp4`: versão loop.
+- `<nome>_com-musica.mp4` e `<nome>_sem-musica.mp4` (versão final com fade); `<nome>_loop_sem-musica.mp4` (versão loop).
+- No relatório: qual música combina com cada corte e o segundo da música onde começar (para ele repetir no app).
 - `<nome>.txt`: legenda para postar (gancho + 3 a 5 hashtags) e o crédito do criador.
 - `capas/`: capas (ver §11).
 - `revisao_<nome>.png`: folha com início, meio, fim e capa, para ele avaliar em 5 segundos.

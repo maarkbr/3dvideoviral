@@ -11,3 +11,7 @@ Cada lição é uma regra verificável. Ler antes de cada trabalho e conferir no
 | 5 | 28/11/2026 | "A capa é ruim" | Seguir a §11 do manual: quadro real expressivo, texto curto enorme, teste de miniatura em 160 px, 3 variações |
 | 6 | 28/11/2026 | "Algumas legendas das referências não são tão bonitas; capte o que tem de bom e faça melhor" | Nunca copiar referência: separar excelente / fraco / como fazemos melhor; legenda testada em 3 estilos antes de fixar |
 | 7 | 28/11/2026 | "Reduza a quantidade de vezes que vou ter que pedir" | Seguir este manual sem pedir aprovação entre etapas; registrar toda crítica como lição; nunca repetir erro já registrado |
+| 8 | 28/11/2026 | "Vamos fazer edições dark, rico, escuro, sem coisas claras" | Identidade DARK RICO da §5A do manual: preto/carvão + branco quente + um acento dourado. Nada de palco claro |
+| 9 | 28/11/2026 | "Cores nas palavras que não têm nada a ver, tipo um 'não' ficar verde" | Cor só com significado: no máximo 1 palavra dourada por frase, e só se carregar a ideia; vermelho só para perda/risco real; na dúvida, branco |
+| 10 | 28/11/2026 | "Sem falar no começo do vídeo (breier · corte)" | Nenhum crédito ou selo na abertura. Crédito no .txt do post e discreto no respiro final |
+| 11 | 28/11/2026 | Quer músicas "slowed & reverb" baixinhas para não levar direitos autorais | Volume baixo não evita direitos: entregar `_sem-musica` (música entra pelo app) e `_com-musica` (prévia), e avisar no relatório |
