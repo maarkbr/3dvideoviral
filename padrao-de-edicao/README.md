@@ -1,5 +1,7 @@
 # Padrão de edição
 
+**Comece por [MANUAL-DO-EDITOR.md](MANUAL-DO-EDITOR.md)** (como trabalhar) e [licoes.md](licoes.md) (erros que nunca repetimos).
+
 Biblioteca de referências estudadas e o padrão de edição que sai delas.
 
 | Ref. | Vídeo | Análise | Padrão |
