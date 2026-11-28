@@ -41,11 +41,12 @@ Nome dos arquivos finais: `<criador>_<tema-curto>_corteNN.mp4` (e `_loop.mp4` qu
 
 ### Etapa 1: Análise
 - Transcrição com tempo de cada palavra (whisper.cpp large-v3-turbo, na placa de vídeo). Revisar nomes, números e termos financeiros (glossário em §8).
-- Em paralelo: folhas de quadros (1 a cada 3 s), detecção de cenas, loudness, onde está o rosto, cenário, qualidade da imagem.
+- **Economia de tokens:** escolha o trecho pela TRANSCRIÇÃO (texto é barato). Do vídeo inteiro, olhe só 1 folha de quadros de baixa resolução para saber cenário, enquadramento e qualidade. Quadros detalhados só do trecho escolhido.
 
 ### Etapa 2: Seleção de trechos (o que mais decide se viraliza)
 - Listar 8 a 10 candidatos. Nota de 1 a 10 em: gancho nos 2 primeiros segundos, ideia que se entende sozinha, emoção (surpresa, polêmica, revelação, número chocante, conselho direto, história pessoal), fechamento forte, vontade de compartilhar ou comentar.
-- Escolher os melhores (padrão: 3), com **temas diferentes**. Duração alvo **30 a 60 s** (até 75 s só se o raciocínio exigir e prender do começo ao fim).
+- **Escolher UM ÚNICO corte por vídeo: o melhor momento, o que mais cativa.** Na dúvida entre dois, vence o que tem o gancho mais forte nos 2 primeiros segundos. Só fazer mais de um corte se ele pedir. Duração alvo **30 a 60 s** (até 75 s só se o raciocínio exigir e prender do começo ao fim).
+- No `cortes.md`, registrar o vencedor e, em uma linha cada, os 2 segundos colocados (para ele pedir depois, se quiser).
 - **Saber quanto cortar:** o trecho começa numa frase completa e forte e termina na conclusão. Cortar tudo o que não serve àquela ideia (tangentes, repetições, "né", "tipo", recomeços). Se dá para tirar uma frase sem perder nada, tire.
 - Salvar em `cortes.md` com o motivo de cada escolha.
 
@@ -146,6 +147,7 @@ Selic, CDI, IPCA, IGP-M, Tesouro Direto, Tesouro IPCA+, CDB, LCI, LCA, FII, ETF,
 - 1 quadro a cada 0,5 s do corte inteiro numa folha.
 - Rubrica de 1 a 10: gancho, seleção do trecho, ritmo, legenda, motion/criatividade, som, começo, fim, enquadramento, acabamento.
 - **Meta: cada quesito ≥ 8 E maior ou igual à melhor referência daquele quesito** (ver padrões). Consertar os 3 piores e repetir até passar.
+- **Economia:** revisar primeiro com prévias de baixa resolução e quadros-chave; só renderizar em resolução cheia quando a prévia passar. No máximo 3 rodadas de correção; se ainda não passar, entregar e dizer no relatório o que ficou abaixo de 8 e por quê.
 
 **Lições** (ver §12): conferir item por item que nenhuma lição registrada em `licoes.md` foi violada.
 
@@ -166,7 +168,7 @@ Relatório (curto): para cada corte, o arquivo, a duração, o tema, por que pre
 - Rosto grande e expressivo (35 a 50% da altura), texto de 2 a 5 palavras enorme e legível em 160 px de largura, 1 palavra em cor de destaque, pessoa recortada com contorno ou brilho leve, fundo escurecido, desfocado ou na cor da identidade.
 - Área segura 3:4 central (y de 240 a 1680). Nada nos 15% de baixo.
 - O texto desperta curiosidade sem mentir e não repete o título.
-- 3 variações por corte, teste de miniatura (1080, 360 e 160 px, em fundo claro e escuro), escolher a vencedora com notas ≥ 8.
+- 2 variações, teste de miniatura (1080, 360 e 160 px, em fundo claro e escuro), escolher a vencedora com notas ≥ 8.
 - YouTube Shorts: conferir na documentação atual se aceita capa personalizada. Se só aceitar quadro do vídeo, gerar `_yt.mp4` com a capa como quadro de ~0,3 s no **final** e informar o segundo.
 
 ## 12. Aprendizado contínuo (o mais importante)
