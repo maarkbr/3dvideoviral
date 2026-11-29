@@ -1,5 +1,47 @@
 # Vinheta final da marca: EXPERIENCE
 
+## VERSÃO 2 (atual): `experience_outro_v2_4k60.mp4`
+- 2160×3840, 60 fps, **7,0 s**, H.264 (CRF 14), fundo preto, **com o design de som embutido** (AAC). Som separado: `experience_outro_v2_sfx.wav` (−18,0 LUFS, pico −6,4 dBTP).
+- Emblema original da marca: `C:\Cortes\marca\experience_emblema.svg` (losango de linha fina com um "E" geométrico; a barra de cima vira uma seta de ascensão).
+- Técnica estudada na REF-004 (ritmo, batidas, profundidade, silêncio antes do clímax). Nada do símbolo, do nome, das cores ou do texto da outra marca.
+- Gerador: `fonte\gerar_outro_v2.py 2 60 delivery ..\experience_outro_v2_4k60.mp4` (o som é sintetizado e alinhado no mesmo código).
+
+### Roteiro final (uma batida a cada 1–2 s)
+| Tempo | Imagem | Som |
+|---|---|---|
+| 0,00–1,00 | Preto. O emblema se desenha em linha dourada no centro; um halo de 40 pontinhos se expande e some | Impacto grave suave + brilho agudo no quadro 0 |
+| 1,00–2,10 | O emblema sobe e encolhe; "EXPERIENCE" (Cinzel, ~73% da largura) se revela letra por letra da esquerda para a direita, saindo do desfoque com rastro; a linha dourada se desenha; a luz dourada do fundo sobe de um canto | Sino/pluck em 1,00 s e eco em 1,26 s |
+| 2,10–3,70 | A câmera inclina em 3D; um painel de vidro escuro sobe de baixo em perspectiva; "Construa no escuro." é digitada, cada letra passando de dourado para branco quente, com cursor | Whoosh na subida, toques de teclado em cada letra, riser suave cortado seco em 3,70 s |
+| 3,70–4,20 | Tudo escurece | **Silêncio total** (medido: −91 dB) |
+| 4,20–5,40 | Corte seco: emblema gigante brilhante girando, que encolhe com mola até o tamanho de logo; o nome sai de trás dele (máscara) com rastro de desfoque; linha embaixo | Impacto principal (grave + tom descendo) com 1 quadro de silêncio antes; whoosh curto em 4,67 s |
+| 5,40–7,00 | O logo segura com o brilho respirando, push-in lento e partículas douradas em parallax; fade para preto a partir de 6,4 s | Cauda brilhante até o silêncio |
+
+Fundo vivo o tempo todo: duas luzes douradas andando devagar entre os cantos, vinheta escura e grão fino.
+
+### O que melhorou em relação à versão 1
+- 6 batidas com som (a v1 tinha 1 movimento e nenhum som marcando nada).
+- Profundidade: câmera em 3D, painel atravessando o quadro e partículas em 3 planos.
+- Silêncio antes do clímax e um clímax de verdade (o emblema gigante).
+- Menos espaço vazio: o nome passou de ~60% para ~73% da largura, e o emblema dá ponto de foco.
+- Símbolo próprio da marca, reutilizável.
+
+### Frase
+**Escolhida: "Construa no escuro."** (continuidade com a v1 e com o clima "noite, foco, ambição").
+Outras opções (até 4 palavras): "Constância compra liberdade." · "O longo prazo vence." · "Ninguém vê o alicerce." · "Silêncio. Disciplina. Resultado."
+
+### Notas da prévia (2 rodadas)
+Impacto 8,5 · elegância 9 · modernidade 8,5 · leitura no celular 8,5 · sincronia de som e imagem 9 · vontade de ver de novo 8,5.
+Rodada 1 corrigiu o "E" do emblema, que não aparecia (degradê SVG em linha reta), e aumentou o nome.
+
+### Como encaixar no CapCut (v2)
+1. Termine o corte (versão `_sem-musica`, sem vinheta) ~0,5 s depois da última frase.
+2. Cole `experience_outro_v2_4k60.mp4` logo depois. Ela já tem o som; se não quiser os efeitos, silencie o clipe. Transição opcional: "Dissolver" de 0,3 s.
+3. A música do corte continua por cima: fade-out de ~3,5 s que **termine em 3,7 s da vinheta** (no começo da pausa). Assim o silêncio antes do clímax fica limpo, e o impacto e o logo ficam só com o design de som. Alternativa mais suave: música bem baixa (−12 dB) até o fim, com fade-out terminando em 7,0 s.
+4. O último quadro já é preto: corte o projeto no fim da vinheta.
+
+---
+
+## Versão 1 (mantida): `experience_outro_4k60.mp4` + `experience_outro_sfx.wav`
 Arquivos em `C:\Cortes\marca\outro\`:
 - `experience_outro_4k60.mp4`: 2160×3840, 60 fps, 6,0 s, H.264 (CRF 14, perfil high), fundo preto, **sem áudio**.
 - `experience_outro_sfx.wav`: só os efeitos (48 kHz, 24 bits, 6,0 s, −21 LUFS, pico −4,4 dBFS). Sem música.
