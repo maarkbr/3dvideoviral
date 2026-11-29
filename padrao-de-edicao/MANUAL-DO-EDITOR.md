@@ -107,6 +107,13 @@ O canal é **dark**: escuro, sóbrio, caro, forte. **Nada de fundo claro**, nada
 - **Tipografia:** sem serifa pesada (Inter Black / Montserrat ExtraBold) para legenda e números; opcional uma serifa elegante (Playfair Display, licença OFL) só para frases de impacto curtas.
 - Os componentes das REF-001/002 continuam valendo, mas **sempre na versão dark** desta paleta.
 
+## 5B. Vinheta final da marca ("Experience")
+
+- Todo corte termina com a **vinheta fixa da marca** (~6 s), guardada em `marca\outro\`. Ela é igual em todos os vídeos.
+- Montagem: depois da última frase e do respiro, a vinheta entra (direto ou com cruzamento de 0,3 a 0,5 s, usando a versão transparente sobre o último quadro). A música do corte **continua por baixo e vai abaixando devagar** até o silêncio no fim da vinheta.
+- A vinheta não tem música própria. Os efeitos sonoros dela ficam num .wav separado.
+- Se ele estiver montando no CapCut, entregar o corte SEM a vinheta e dizer em que segundo encaixá-la.
+
 ## 6. Legenda
 
 - Usar o estilo aprovado em `marca/identidade.md`. Se ainda não houver, criar 3 estilos, testar 5 s de cada sobre o vídeo, comparar lado a lado e escolher com notas. Depois salvar.
