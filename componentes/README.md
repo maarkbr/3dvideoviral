@@ -1,66 +1,74 @@
-# Biblioteca de componentes DARK RICO
+# Biblioteca de componentes DARK RICO — v2
 
-Componentes reutilizáveis para os cortes (HyperFrames: HTML + GSAP), na identidade DARK RICO (manual §5A). Cada um recebe texto, número e tempos, e **já coloca o seu som** (sfx-kit, CC0) no quadro certo.
+Componentes reutilizáveis para os cortes (HyperFrames: HTML + GSAP), identidade DARK RICO (manual §5A), com as regras das **lições 18–25**.
+**Use a v2 (`marca2.py`).** A v1 (`marca.py`) fica só como histórico.
 
-- Código: `marca.py` (classe `Cena`), sobre `hf3.py` (legenda karaokê, palavra-tela, risca, placar, fontes, tratamento dark) e `hf.py` (base).
-- Demo: `demo.py` → `demo_componentes.mp4` (31,1 s, trecho real do Gabriel Breier com os 12 componentes).
-- Regra do manual (§5): **montar os cortes com estes componentes antes de criar algo novo**; componente novo que der certo entra aqui.
+| Arquivo | O que é |
+|---|---|
+| `prepara_base.py` | Prepara o trecho: tratamento de cor único + fundo −1 EV pela máscara da pessoa (`base.mp4`), pessoa recortada com alfa (`pessoa.webm`, para texto **atrás** dela) e caixa do rosto por quadro (`rosto.json`, MediaPipe + 8%) |
+| `marca2.py` | Classe `Cena` com os 12 componentes, a legenda nova e os níveis de brilho |
+| `portoes2.py` | Portões novos: (a) rosto livre, (b) luminância do rosto ±8%, (c) legenda sem final proibido, (d) contraste ≥ 7:1 |
+| `demo2.py` | Demo v2 → `demo_componentes_v2.mp4`; `--portao` gera a silhueta para o portão (a) |
+| `comparacao_v1_v2.png` | v1 (em cima) × v2 (embaixo) nos mesmos 8 instantes |
 
-## Como usar
-```python
-import sys; sys.path.insert(0, r"C:\Cortes\marca\componentes")
-from marca import Cena, filtro_mudos
-c = Cena(duracao)                       # 1080×1920, 30 fps
-c.punch(0.0)                            # ...componentes, com tempos do vídeo editado
-c.karaoke(palavras, chaves=("ideia",), ocultar=[(t0, t1)], fim_fala=t_ultima)
-c.escrever(pasta_hf, base_mp4)          # depois: node plugin-cli.mjs render . -o saida.mp4 -f 30
-# na mixagem final: ffmpeg ... -af filtro_mudos(c.mudos)   (silêncio do componente 12)
+## Fluxo
+```bat
+python prepara_base.py trecho.mp4 pasta            :: base.mp4, pessoa.webm, rosto.json
+python demo2.py --rascunho                         :: prévia
+python demo2.py --portao                           :: silhueta para o portão (a)
+python demo2.py                                    :: final
+python portoes2.py final.mp4 pasta\silhueta.mp4 pasta
 ```
-`palavras` = lista `{"w", "a", "b"}` com tempos já no vídeo editado (ex.: `palavras_editadas_v3.json`).
+```python
+from marca2 import Cena
+c = Cena(duracao, "pasta/rosto.json", cortes=[...])       # cortes = tempos das emendas no vídeo editado
+c.palavra([('30 anos <span style="color:#E8CF8F">× 20</span>', 2.50, "#F2F0EA")], 2.45, 3.95, nivel=3)
+c.camera(punches=[(2.40, 1.06)]); c.legenda(palavras, chaves=("ideia",))
+c.escrever(pasta_hf, "base.mp4", "pessoa.webm")
+```
 
-## Curvas (PADRAO-GERAL, medidas na REF-005)
-- **Nascer** (elemento crescendo de um ponto): 333 ms, `cubic-bezier(0.45,0,0.2,1)` → no GSAP `power3.inOut` (aproximação).
-- **Viagem** (câmera, linha que se desenha): 1,2–1,4 s, `cubic-bezier(0.55,0,0.25,1)` → `power2.inOut`.
-- **Antecipação:** palavra na tela 2 a 4 quadros (≈ 0,10 s) antes da fala; na punchline até ~10 quadros.
+## Camadas
+base tratada → escurecimento só do **fundo** → elementos **atrás** da pessoa → **pessoa recortada** → elementos na frente → luz/flash → **legenda** → grão. Escurecer o fundo nunca muda o rosto.
+
+## Regras fixas (resumo das lições 18–25)
+- **Legenda:** tudo #F2F0EA a 100%; a palavra falada ganha escala 1,08 (90 ms) → 1,00 (160 ms) e brilho branco; 1 dourada por frase com brilho dourado; sombra difusa + contorno de 2 px, sem caixa; Inter Black 62 px, −1%, 1,05; **quebra por sentido** (2–5 palavras, nunca termina em palavra proibida, número junto da unidade); entrada 140 ms, saída 100 ms; y ≈ 1300; some quando há texto grande.
+- **Rosto livre:** cada componente consulta `Cena.caixa(t0, t1)` e se posiciona acima da cabeça (`topo_livre`: testa − 150 px de cabelo), nas laterais ou **atrás** da pessoa.
+- **Brilho por nível:** N1 nenhum · N2 fixo 12 px/30% · N3 pulso 70% → 35% + faixa de luz em 350 ms · N4 bloom 28 px/80% + partículas (600 ms) + flash de +12% em 3 quadros.
+- **Um foco por vez**, ~1,5 s entre componentes; num corte: máx. 1 N4, 2–3 N3.
+- **Câmera:** respiração 1,00 → 1,04 em cada plano; punch-in só nos N3/N4.
+- **Som:** N2 tique (0,16), N3 whoosh + impacto leve (0,28), N4 impacto grave + cauda (0,42) → −18 a −24 dB da voz depois do master.
+- **Sem barra de progresso.** Área segura: fora dos 8% de cima, 20% de baixo e 12% da direita.
 
 ## Componentes
 
-| # | Componente | Método | Nível | Quando usar | Som |
+| # | Componente | Método | Nível | Onde fica | Som |
 |---|---|---|---|---|---|
-| 1 | Legenda karaokê | `karaoke(palavras, chaves, ocultar, fim_fala)` | N1 | Sempre, o corte inteiro | — |
-| 2 | Palavra-tela | `palavra(linhas, t0, t1, antecipa=.10, fonte=170)` | N2–N3 | 2 a 4 frases mais fortes: números, contrastes, punchline | whoosh (+ impacto opcional) |
-| 3 | Curva dourada com marcadores | `curva(t0, t1, marcadores=[(texto, fração, t)], dur=1.0)` | N3 | Crescimento, evolução, "chegar lá", previsibilidade | riser + tique por marcador + brilho |
-| 4 | Odômetro | `odometro(de, ate, t0, t_pousa, t1, sufixo, rotulo)` | N3 | Número que é prova ou contraste ("10×", "R$ 50 mi", anos) | whoosh + cliques + impacto no pouso |
-| 5 | Lista de ícones (placar) | `lista(itens=[(rótulo, ícone, t)], t1, tam=130)` | N3 | Lista falada de 3 a 5 itens; cada item na sílaba tônica | tique por item |
-| 6 | Negação | `negacao(html, t0, t_risca, t_cai, t1, resto=None)` | N2 | "Não é X", crença errada, erro | swish no risco + whoosh na queda |
-| 7 | Luz dourada (virada) | `luz(t, dur=.55)` | N3 | Virada do argumento ("mas", "eu quero que…"), depois de um silêncio | whoosh 8 quadros antes + brilho |
-| 8 | Órbita 3D de ícones | `orbita(centro_html, icones=[(ícone, t)], t0, t1)` | N4 | 1 vez por corte, no momento mais especial: "tudo gira em volta de X" | brilho + pop por ícone |
-| 9 | Painel de vidro digitado | `painel(texto, t0, t1, dur_digita=.6)` | N2–N3 | Pergunta, frase-tese, citação curta | whoosh + teclas |
-| 10 | Câmera | `punch(t, de=1.12)` / `respiro(t0, t1, ate=1.06)` | N1–N2 | Punch no quadro 0 e nas viradas; respiro nas frases emocionais | grave suave no punch |
-| 11 | Troca de fundo/luz | `fundo(t0, t1, "frio" \| "ouro")` | N1–N2 | "frio" na fase do problema; "ouro" na solução/promessa | whoosh lento |
-| 12 | Silêncio + corte | `silencio(t0, t1)` | N3 (preparação) | Logo antes do clímax ou da virada; 0,5–1,0 s | **mixagem muda** em `c.mudos`; impacto no corte |
+| 1 | Legenda | `legenda(palavras, chaves, y=1300)` | N1 | y ≈ 1300 | — |
+| 2 | Palavra-tela | `palavra(linhas, t0, t1, nivel=3, fonte=150, antecipa=.10, atras=True)` | N2–N3 | **atrás** da pessoa, acima da cabeça | whoosh + impacto leve |
+| 3 | Curva dourada | `curva(t0, t1, marcadores=[(texto, fração, t)], nivel=3, dur=.9)` | N3 | acima da cabeça | whoosh + tique por marcador |
+| 4 | Odômetro | `odometro(de, ate, t0, t_pousa, t1, nivel=4, fonte=300, sufixo="×")` | N3–N4 | **atrás** da pessoa | cliques + impacto grave + cauda (N4) |
+| 5 | Lista de ícones | `lista(itens=[(rótulo, ícone, t)], t1, nivel=2, y=1120, tam=96)` | N2 | tronco, abaixo do rosto | tique por item |
+| 6 | Negação | `negacao(palavra, t0, t_risca, t_cai, t1)` | N2 | acima da cabeça | tique no risco + swish na queda |
+| 7 | Luz dourada | `luz(t, dur=.4, intensidade=.30)` | N3 | borda oposta ao rosto | whoosh antes + brilho |
+| 8 | Órbita 3D | `orbita(centro_html, icones=[(ícone, t)], t0, t1)` | N3 (N4 se for o único) | **atrás**, acima da cabeça | pop por ícone + brilho |
+| 9 | Painel de vidro | `painel(texto, t0, t1, dur_digita=.9)` | N2 | tronco; legenda some | whoosh + tecla por letra |
+| 10 | Câmera | `camera(punches=[(t, escala)])` | N1–N2 | — | — |
+| 11 | Fundo | `fundo(t0, t1, "frio" \| "ouro")` | N1–N2 | só no fundo | whoosh lento |
+| 12 | Virada | `virada(t0, dur=.35)` | preparação | tela a 30%, voz continua, **música e efeitos mudos** (`mudos_musica`) | impacto grave no fim |
 
-Ícones em traço fino disponíveis (`ICON`): alvo, x, livro, raio, sobe, pessoa, relogio, check, estrela, chave.
+Ícones (`ICON`): alvo, x, livro, raio, sobe, casa, avião, cifrão, coração, troféu.
 
-## Distribuição recomendada num corte de 30–60 s
-- N1 o tempo todo (karaokê, câmera).
-- N2–N3: 1 a cada 3–5 s, sempre preso a uma palavra.
-- **N4 uma vez só** (órbita), perto do clímax.
-- Silêncio (12) + luz (7) juntos, na virada principal.
-
-## Demo (`demo_componentes.mp4`)
+## Demo v2 (`demo_componentes_v2.mp4`, 31,1 s)
 | Tempo | Fala | Componente |
 |---|---|---|
-| 0,0 | "essa comparação…" | 10 punch + 11 fundo frio |
-| 2,5–3,9 | "30 anos e você 20" | 2 palavra-tela |
-| 4,1–5,4 | "comparação errada" | 6 negação |
-| 5,5–7,6 | "você sempre vai se sentir inferior" | 10 respiro |
-| 9,8–11,9 | "10 vezes mais tempo" | 4 odômetro (1 → 10×) |
-| 13,8–16,3 | "tentativa, erro, aprendizado, ação, movimento" | 5 lista |
-| 16,3–19,3 | "pessoas que têm a vida que você quer ter" | 8 órbita (N4) |
-| 19,5–23,0 | "ao invés de inspiração, comparação" | 9 painel |
-| 23,2–24,1 | (pausa) | 12 silêncio + corte |
-| 24,1 | "Eu quero que você…" | 7 luz + 11 fundo ouro + 10 punch |
-| 26,2–27,8 | "inspiração e não comparação" | 2 palavra-tela |
-| 28,0–31,1 | "a pessoa conseguiu chegar lá" | 3 curva |
-| todo | — | 1 karaokê |
+| 0–7,6 | fase do problema | 11 fundo frio |
+| 2,4–3,9 | "30 anos e você 20" | 2 palavra-tela N3 (atrás) |
+| 9,8–11,9 | "10 vezes mais tempo" | 4 odômetro **N4** (atrás) |
+| 13,7–16,3 | "tentativa, erro, aprendizado, ação, movimento" | 5 lista N2 (4 na tela) |
+| 17,8–20,0 | "a vida que você quer ter" | 8 órbita N3 (casa, avião, cifrão, coração) |
+| 21,4–22,8 | "ao invés de inspiração, comparação" | 9 painel N2 |
+| 23,15–23,5 | (antes da virada) | 12 virada |
+| 24,1 | "Eu quero que você…" | 7 luz + 11 fundo ouro + punch |
+| 26,6–27,9 | "não como comparação" | 6 negação |
+| 29,4–31,1 | "conseguiu chegar lá" | 3 curva N3 |
+| todo | — | 1 legenda + 10 câmera (respiração por plano) |

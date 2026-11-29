@@ -100,6 +100,8 @@ Seguir §11.
 
 ## 5A. Identidade visual: DARK RICO (padrão do canal)
 
+- **Nunca cobrir o rosto** (lição 19): use o espaço acima da cabeça, as laterais do tronco ou **atrás da pessoa** (recorte). **Um foco por vez** e níveis com intenção: máx. 1 N4, 2–3 N3 por corte; brilho por nível (lição 21). **Sem barra de progresso.** Tratamento de cor único com fundo −1 EV pela máscara da pessoa (lição 20). Detalhes e parâmetros: `marca\componentes\README.md`.
+
 O canal é **dark**: escuro, sóbrio, caro, forte. **Nada de fundo claro**, nada de palco branco, nada de cores aleatórias.
 - **Paleta:** preto profundo #050505, carvão #111214, cinza-grafite #2A2B2E para cartões e pílulas; texto branco quente #F2F0EA e cinza #9A9AA0 para o secundário; **um único acento: dourado/champagne #C9A45C** (brilho suave #E8CF8F).
 - **Vermelho escuro #B3261E** existe só para perda, risco ou erro de verdade (ex.: "−R$ 40 mil", "falência"). Nunca outra cor.
@@ -119,7 +121,7 @@ O canal é **dark**: escuro, sóbrio, caro, forte. **Nada de fundo claro**, nada
 ## 6. Legenda
 
 - Usar o estilo aprovado em `marca/identidade.md`. Se ainda não houver, criar 3 estilos, testar 5 s de cada sobre o vídeo, comparar lado a lado e escolher com notas. Depois salvar.
-- Base: fonte forte e muito legível (Inter ExtraBold/Black ou similar com licença livre), **karaokê** (2 a 5 palavras na tela; não faladas em branco a 55%, a falada em branco 100%), **no máximo 1 palavra-chave por frase em dourado** e só se ela carregar a ideia (regra da §5A), escala leve (1,0 → 1,06), sombra escura suave para ler em qualquer fundo. Sem caixa branca atrás da legenda. Animação de entrada de ~150 ms.
+- **Legenda (lição 18):** todas as palavras em branco quente #F2F0EA a 100%; a falada ganha **escala 1,00→1,08 (90 ms) → 1,00 (160 ms)** e brilho branco suave (0 0 14px rgba(255,255,255,.35)) só enquanto é falada; **no máximo 1 palavra-chave por frase em dourado** #E8CF8F (só se carregar a ideia), com brilho dourado no tempo dela; sombra escura difusa + contorno de 2 px rgba(0,0,0,.35), **sem caixa**; Inter Black ~62 px, tracking −1%, entrelinha 1,05, centralizada. **Quebra por sentido**: blocos de 2–5 palavras que formam uma unidade; nunca terminar em artigo, preposição, conjunção, "que", "de", "a", "à", "com", "se"; nunca separar número de unidade nem nome de sobrenome; máx. 2 linhas, a de cima não menor que metade da de baixo. Entrada do bloco: opacidade + subida de 12 px + desfoque 6→0 em 140 ms; saída em 100 ms. Posição fixa em y ≈ 1300; quando houver texto grande (palavra-tela, número, painel), a legenda some (100 ms) — nunca dois textos disputando o olhar.
 - Tamanho mínimo: altura de letra ~42 px em 1080×1920. Máximo 2 linhas. Quebras inteligentes (nunca separar artigo do substantivo nem número da unidade).
 - Posição: acima da faixa da interface (fora dos 20% de baixo e dos 12% da direita). Quando um gráfico ocupar a área, a legenda sobe. Nunca sobrepor.
 - Sincronia: a palavra acende no máximo 2 quadros antes ou depois do som.
@@ -150,6 +152,7 @@ Selic, CDI, IPCA, IGP-M, Tesouro Direto, Tesouro IPCA+, CDB, LCI, LCA, FII, ETF,
 - `astats`: sem clipping.
 - Caixas de texto (medir no HTML): nada fora da área segura, nada cortado, nada sobreposto.
 - Legenda × transcrição: todas as palavras presentes, sincronia ≤ 2 quadros.
+- **Novos (lição 25, `marca\componentes\portoes2.py`):** (a) **0 quadros** com elemento sobre a caixa do rosto (MediaPipe + 8%; render "silhueta"); (b) luminância média do rosto por plano dentro de **±8%** (fora da virada e do flash N4); (c) nenhum bloco de legenda termina em palavra proibida; (d) contraste efetivo legenda × fundo **≥ 7:1**.
 
 **Visuais** (olhar, não só medir):
 - Os primeiros 3 s e os últimos 3 s quadro a quadro.
