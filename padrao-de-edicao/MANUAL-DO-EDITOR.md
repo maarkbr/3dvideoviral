@@ -67,6 +67,8 @@ Seguir §11.
 
 ## 5. Direção de edição
 
+- **Montar os cortes com os componentes de `marca\componentes\` antes de criar algo novo; componente novo que der certo entra na biblioteca.** (Catálogo e níveis N1–N4 em `marca\componentes\README.md`; cópia do código em `componentes/` no repositório.)
+
 ### Começo (0 a 1,5 s): é onde se perde ou ganha o espectador
 - O primeiro quadro já é "vídeo": nada de preto, olho fechado, boca no meio da palavra ou gesto cortado. Ajustar quadro a quadro.
 - Começar pela frase mais forte do trecho. Pode reordenar frases **só** se não mudar o sentido.
