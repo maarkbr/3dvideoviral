@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbearia</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<script>
+/* ======================= CONFIG — preencher por cliente ======================= */
+const CONFIG = {
+  nome: "Barbearia Exemplo",
+  slogan: "Corte de respeito, do jeito que você gosta.",
+  cidade: "São Paulo",
+  bairro: "Centro",
+  endereco: "Rua Exemplo, 123 - Centro, São Paulo - SP",
+  mapsQuery: "Barbearia Exemplo Rua Exemplo 123 São Paulo",
+  whatsapp: "5511999999999",           // só números, com 55 + DDD
+  mensagemWhats: "Olá! Vi o site e quero marcar um horário.",
+  instagram: "",                        // ex: "barbeariaexemplo" (sem @)
+  nota: "5,0",
+  numAvaliacoes: 0,
+  horarios: [
+    ["Segunda a Sexta", "09:00 – 20:00"],
+    ["Sábado", "08:00 – 18:00"],
+    ["Domingo", "Fechado"],
+  ],
+  servicos: [   // preço "" esconde o valor
+    ["Corte", "Máquina e tesoura, com acabamento", ""],
+    ["Barba", "Toalha quente e navalha", ""],
+    ["Corte + Barba", "O combo completo", ""],
+    ["Sobrancelha", "Na navalha", ""],
+  ],
+  avaliacoes: [ // SOMENTE avaliações reais do Google: [primeiro nome, texto]
+    ["Cliente", "Cole aqui uma avaliação real do Google."],
+  ],
+  fotos: [      // ilustrativas até o cliente mandar as dele
+    "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&q=70",
+    "https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900&q=70",
+    "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&q=70",
+  ],
+  cor: "#c8a45c",
+};
+/* ============================================================================== */
+</script>
+<style>
+:root{--ouro:#c8a45c;--bg:#0f0f10;--bg2:#18181a;--txt:#f2efe9;--mut:#a7a29a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+h1,h2,h3{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px;font-size:17px;box-shadow:0 8px 24px rgba(37,211,102,.25)}
+.btn svg{width:22px;height:22px}
+.btn.alt{background:transparent;border:1.5px solid var(--ouro);color:var(--ouro);box-shadow:none}
+header.hero{min-height:92vh;display:flex;align-items:flex-end;padding:0 0 64px;background:linear-gradient(180deg,rgba(15,15,16,.35),rgba(15,15,16,.95) 80%),var(--hero) center/cover}
+.hero h1{font-size:clamp(40px,9vw,78px);line-height:1}
+.hero p.s{color:var(--mut);font-size:18px;margin:14px 0 26px;max-width:520px}
+.rating{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border-radius:999px;padding:7px 14px;font-size:14px;margin-bottom:18px}
+.rating b{color:var(--ouro)}
+.stars{color:#fbbc04;letter-spacing:2px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 0}
+section h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.lead{color:var(--mut);margin-bottom:32px}
+.alt-bg{background:var(--bg2)}
+.serv{display:grid;gap:14px}
+.serv .it{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed #333;padding:14px 0}
+.serv h3{font-size:20px}
+.serv p{color:var(--mut);font-size:14px}
+.serv .pr{font-family:Oswald;color:var(--ouro);font-size:22px;white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rev{background:var(--bg);border:1px solid #2a2a2d;border-radius:14px;padding:22px}
+.rev p{margin:10px 0 12px}
+.rev small{color:var(--mut)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2a2a2d}
+iframe{width:100%;height:300px;border:0;border-radius:14px;filter:grayscale(.3)}
+footer{padding:40px 0 110px;text-align:center;color:var(--mut);font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:9;animation:pulse 2.2s infinite}
+.float svg{width:34px;height:34px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+</style>
+</head>
+<body>
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div class="rating"><span class="stars">★★★★★</span><b id="nota"></b><span id="nAval"></span></div>
+    <h1 id="nome"></h1>
+    <p class="s" id="slogan"></p>
+    <div class="ctas">
+      <a class="btn wa" href="#"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm6.4 18.4c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.8-5.6-5-.2-.2-1.4-1.8-1.4-3.4s.8-2.4 1.1-2.8c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.3.6.9 2.2 1 2.4.1.2.1.3 0 .5-.4.8-.8.8-.5 1.3 1 1.7 2 2.3 3.6 3.1.3.1.4.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1l2.2 1c.3.2.5.2.6.4.1.1.1.8-.2 1.6z"/></svg>Agendar pelo WhatsApp</a>
+      <a class="btn alt" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+</header>
+
+<section id="servicos"><div class="wrap">
+  <h2>Serviços</h2><p class="lead">Escolha o seu e garanta o horário pelo WhatsApp.</p>
+  <div class="serv" id="servList"></div>
+</div></section>
+
+<section class="alt-bg"><div class="wrap">
+  <h2>O espaço</h2><p class="lead">Ambiente pensado para você relaxar enquanto cuida do visual.</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Quem já veio, aprova</h2><p class="lead" id="revLead"></p>
+  <div class="revs" id="revs"></div>
+</div></section>
+
+<section class="alt-bg"><div class="wrap info">
+  <div>
+    <h2>Horários</h2><p class="lead" id="end"></p>
+    <div class="hrs" id="hrs"></div>
+    <p style="margin-top:24px"><a class="btn wa" href="#">Marcar meu horário</a></p>
+  </div>
+  <iframe id="map" loading="lazy" title="Mapa"></iframe>
+</div></section>
+
+<footer><div class="wrap"><p id="foot"></p></div></footer>
+<a class="float wa" href="#" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm6.4 18.4c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.8-5.6-5-.2-.2-1.4-1.8-1.4-3.4s.8-2.4 1.1-2.8c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.3.6.9 2.2 1 2.4.1.2.1.3 0 .5-.4.8-.8.8-.5 1.3 1 1.7 2 2.3 3.6 3.1.3.1.4.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1l2.2 1c.3.2.5.2.6.4.1.1.1.8-.2 1.6z"/></svg></a>
+
+<script>
+const C = CONFIG, $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.title = `${C.nome} | Barbearia em ${C.bairro}, ${C.cidade}`;
+document.querySelector('meta[name=description]').content = `${C.nome}: nota ${C.nota} no Google. ${C.endereco}. Agende pelo WhatsApp.`;
+document.documentElement.style.setProperty('--ouro', C.cor);
+$('hero').style.setProperty('--hero', `url(${C.fotos[0]})`);
+$('nome').textContent = C.nome; $('slogan').textContent = C.slogan;
+$('nota').textContent = C.nota;
+$('nAval').textContent = C.numAvaliacoes ? `· ${C.numAvaliacoes} avaliações no Google` : 'no Google';
+const wa = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(C.mensagemWhats)}`;
+document.querySelectorAll('.wa').forEach(a => { a.href = wa; a.target = '_blank'; a.rel = 'noopener'; });
+$('servList').innerHTML = C.servicos.map(([n,d,p]) => `<div class="it"><div><h3>${esc(n)}</h3><p>${esc(d)}</p></div>${p?`<div class="pr">${esc(p)}</div>`:''}</div>`).join('');
+$('gal').innerHTML = C.fotos.map(f => `<img src="${esc(f)}" alt="${esc(C.nome)}" loading="lazy">`).join('');
+$('revLead').textContent = `Nota ${C.nota} no Google${C.numAvaliacoes ? `, com ${C.numAvaliacoes} avaliações` : ''}.`;
+$('revs').innerHTML = C.avaliacoes.map(([n,t]) => `<div class="rev"><span class="stars">★★★★★</span><p>“${esc(t)}”</p><small>${esc(n)} · avaliação no Google</small></div>`).join('');
+$('end').textContent = C.endereco;
+$('hrs').innerHTML = C.horarios.map(([d,h]) => `<div><span>${esc(d)}</span><b>${esc(h)}</b></div>`).join('');
+$('map').src = `https://www.google.com/maps?q=${encodeURIComponent(C.mapsQuery)}&output=embed`;
+$('foot').innerHTML = `${esc(C.nome)} · ${esc(C.endereco)}${C.instagram ? ` · <a href="https://instagram.com/${esc(C.instagram)}" target="_blank" rel="noopener">@${esc(C.instagram)}</a>` : ''}`;
+</script>
+</body>
+</html>
