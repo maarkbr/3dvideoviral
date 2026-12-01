@@ -1,0 +1,35 @@
+{
+  "slug": "belavista-capao",
+  "empresa": "Pousada Bela Vista do Capão",
+  "segmento": "pousada",
+  "cidade": "Vale do Capão (Palmeiras) - BA",
+  "whatsapp": "5575981743159",
+  "whatsapp_confirmado": false,
+  "nota": "4,8",
+  "avaliacoes": 174,
+  "consulta": "2026-12-01",
+  "insight": "Quem busca o nome no Google Maps vê o cartão oficial sem site e mais 3 cartões com o mesmo nome cujos botões de site levam a páginas de revenda de reservas.",
+  "fatos": [
+    "Google Maps: 4,8 com 174 avaliações; cartão oficial sem site (consulta 2026-12-01)",
+    "Google Maps: Wi-Fi gratuito, estacionamento e aceita animais",
+    "Avaliações citam o anfitrião Ivan pelo nome e a cozinha bem equipada dos chalés",
+    "Google Hotéis: diária de R$ 298 para 15 a 16/12, 2 adultos"
+  ],
+  "avaliacoes_reais": [
+    [
+      "Jane",
+      "Escolhemos a casa da super vista"
+    ],
+    [
+      "Andréia",
+      "perfeita para quem quer aproveitar as cachoeiras e ao mesmo tempo descansar"
+    ],
+    [
+      "Kimberly",
+      "Não trocaria essa Pousada por nenhuma outra. Estou indo pela terceira vez"
+    ]
+  ],
+  "link": "https://belavista-capao.netlify.app",
+  "abertura": "Oi, tudo certo? Aqui é o Isaac. Vi que a Pousada Bela Vista do Capão tem nota 4,8 com 174 avaliações no Google, mas ainda não tem site, então tomei a liberdade de fazer um pra vocês. Olha como ficou:\nhttps://belavista-capao.netlify.app\nO hóspede reserva direto com vocês pelo WhatsApp, sem passar por site de revenda.\nCurtiu?",
+  "sinais_preco": "Poucos chalés (3 tipos de unidade em revendedores: família, quádruplo, casa de 2 quartos); diária de R$ 298 no Google para 15 a 16/12; 174 avaliações no Google."
+}
