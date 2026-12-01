@@ -31,8 +31,9 @@ Diferencial: **não mandamos mais mensagens que os concorrentes; mostramos o sit
 Funil:
 `ENCONTRAR → VERIFICAR "SEM SITE" → INVESTIGAR → PONTUAR → DOSSIÊ → (aprovação) DEMO → ABORDAGEM → (aprovação) ENVIO → CONVERSA → PROPOSTA → VENDA → APRENDIZADO`
 
-Oferta base (o senhor pode alterar — sempre leia `sistema/oferta.md` antes de citar preço):
-- Site completo, responsivo, com domínio e hospedagem do 1º ano, botão de WhatsApp, mapa, horários, serviços: **R$ 297 pagamento único** (preço de referência dos testes).
+Oferta base (sempre leia `sistema/oferta.md` antes de falar de valores):
+- Site completo, responsivo, com domínio e hospedagem do 1º ano, botão de WhatsApp, mapa, horários, serviços.
+- **Preço: ainda não definido.** Será decidido com o senhor caso a caso, a partir do que a pesquisa revelar sobre cada cliente (segmento, porte, escopo). **Nunca cite valor ao cliente sem o senhor aprovar o número daquele lead.** Registre no dossiê os dados que ajudam a precificar (escopo provável, número de páginas/serviços, concorrentes, sinais de porte) e, quando o cliente perguntar "quanto é?", responda que vai confirmar o valor e acione o senhor.
 - Ajustes depois: pelo WhatsApp, sem o cliente mexer em nada.
 - Upsell opcional: manutenção mensal, Google Business Profile otimizado.
 
@@ -217,7 +218,7 @@ Exemplo de referência (barbearia — adapte, nunca copie):
 
 ### 8.3 Roteiro de sequência (ver `prospeccao/playbook.md`)
 - Resposta positiva → explicar esforço e origem dos dados (públicos), oferecer trocar fotos por reais e incluir serviços/preços.
-- "Foi de graça?" / "Quanto é?" → demo grátis, valor = quem usa é o cliente final; preço de `sistema/oferta.md`; o que inclui.
+- "Foi de graça?" / "Quanto é?" → demo grátis, valor = quem usa é o cliente final; o que inclui; valor **só depois de o senhor aprovar o preço daquele lead** (escale a ele).
 - "E manutenção?" → fica com a gente; mudanças pelo WhatsApp.
 - Fechamento → pedir fotos e lista de serviços/preços; site final para aprovação; pagamento conforme `oferta.md` (o senhor confirma recebimento — você nunca afirma que um pagamento caiu).
 
