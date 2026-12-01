@@ -58,7 +58,7 @@ def main():
             "cidade": cidade, "endereco": p.get("formattedAddress",""), "telefone": p.get("nationalPhoneNumber",""),
             "site_google": p.get("websiteUri",""), "nota": p.get("rating",""), "avaliacoes": p.get("userRatingCount",0),
             "maps": p.get("googleMapsUri",""), "score_inicial": tot, "detalhe_score": json.dumps(s), "evidencias": " | ".join(ev),
-            "etapa": "1-Descoberto" if tot < 50 else "2-Em investigação"})
+            "etapa": "Descartado-tem site" if s["site"] == 0 else "1-Descoberto" if tot < 50 else "2-Em investigação"})
     linhas.sort(key=lambda x: -x["score_inicial"])
     arq = "crm.csv"; novo = not os.path.exists(arq)
     vistos = set() if novo else {r["place_id"] for r in csv.DictReader(open(arq))}
