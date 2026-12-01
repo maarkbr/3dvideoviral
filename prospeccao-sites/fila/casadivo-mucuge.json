@@ -1,0 +1,35 @@
+{
+  "slug": "casadivo-mucuge",
+  "empresa": "Casa di Vó",
+  "segmento": "pousada",
+  "cidade": "Mucugê - BA",
+  "whatsapp": "5575981701080",
+  "whatsapp_confirmado": false,
+  "nota": "4,9",
+  "avaliacoes": 100,
+  "consulta": "2026-12-01",
+  "insight": "O botão de site do perfil no Google leva a um endereço que dá erro (casa-di-vo.lasalceda.es, erro 522), e a bio do Instagram manda para o Booking: não há canal próprio de reserva.",
+  "fatos": [
+    "Google Maps: 4,9 com 100 avaliações; link de site do perfil dá erro 522 (consulta 2026-12-01)",
+    "Instagram @nacasadivo: 2.135 seguidores; bio 'Aconchego e vibes positiva na cidade mais charmosa da Chapada Diamantina - Mucugê', link para o Booking",
+    "Avaliações citam a dona Maria pelo nome, o pão caseiro e o café 'do melhor jeitinho baiano'",
+    "No Google aparece como 'hospedagem e condução turística'"
+  ],
+  "avaliacoes_reais": [
+    [
+      "Júlia",
+      "Maria é uma excelente anfitriã, muito solícita, e faz um pão caseiro maravilhoso!"
+    ],
+    [
+      "Moacir",
+      "Ótima pousada. O café da manhã é excelente. A Dona Maria é muito simpática."
+    ],
+    [
+      "Felícia",
+      "A pousada faz jus ao nome!"
+    ]
+  ],
+  "link": "https://casadivo-mucuge.netlify.app",
+  "abertura": "Oi, tudo certo? Aqui é o Isaac. Vi que a Casa di Vó tem nota 4,9 com 100 avaliações no Google, mas o link de site que aparece lá está dando erro, então tomei a liberdade de fazer um site pra vocês. Olha como ficou:\nhttps://casadivo-mucuge.netlify.app\nO hóspede reserva direto com vocês pelo WhatsApp, sem comissão de plataforma.\nCurtiu?",
+  "sinais_preco": "Pousada familiar pequena em Mucugê; também oferece condução turística; Instagram com 2,1 mil seguidores; 100 avaliações no Google; depende do Booking (link da bio). WhatsApp não confirmado: é o celular do Google."
+}
