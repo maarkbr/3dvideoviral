@@ -1,0 +1,35 @@
+{
+  "slug": "pousadadarita-lencois",
+  "empresa": "Pousada da Rita",
+  "segmento": "pousada",
+  "cidade": "Lençóis - BA",
+  "whatsapp": "5575999156791",
+  "whatsapp_confirmado": true,
+  "nota": "4,8",
+  "avaliacoes": 50,
+  "consulta": "2026-12-01",
+  "insight": "O perfil no Google tem nota 4,8, mas não leva a site, Instagram nem à página de reservas: quem encontra a pousada no Google só vê o telefone.",
+  "fatos": [
+    "Google Maps: 4,8 com 50 avaliações, perfil sem site (consulta 2026-12-01)",
+    "Instagram @pousadadarita1: 2.012 seguidores; bio diz 'A poucos passos da famosa rua da #baderna' e tem link de WhatsApp",
+    "Tem página de reservas online (reservas.quartoverde.com.br/pousadadarita), que não aparece no Google",
+    "Avaliações citam a dona Rita pelo nome, a limpeza e o café personalizado"
+  ],
+  "avaliacoes_reais": [
+    [
+      "Protasio",
+      "Rita é uma pessoa maravilhosa., muito atenciosa e preocupada em atender às necessidades dos hóspedes."
+    ],
+    [
+      "Valdelice",
+      "preparou um magnífico cuscuz com ovos mexidos, além de outras variedades como bolos, frutas, suco, etc"
+    ],
+    [
+      "Tamiris",
+      "Lugar maravilhoso,acolhedor, organização impecável. Tratamento 5 estrelas."
+    ]
+  ],
+  "link": "https://pousadadarita-lencois.netlify.app",
+  "abertura": "Oi, tudo certo? Aqui é o Isaac. Vi que a Pousada da Rita tem nota 4,8 no Google e os hóspedes elogiam muito a dona Rita, mas ainda não tem site, então tomei a liberdade de fazer um pra vocês. Olha como ficou:\nhttps://pousadadarita-lencois.netlify.app\nO hóspede reserva direto com vocês pelo WhatsApp, sem comissão de plataforma.\nCurtiu?",
+  "sinais_preco": "Pousada pequena no centro de Lençóis; já usa motor de reservas (Quarto Verde); Instagram com 2 mil seguidores; diária média de cerca de US$ 85 em agregador."
+}

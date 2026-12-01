@@ -1,0 +1,7 @@
+# Direção de arte — Pousada da Rita (Lençóis, Chapada Diamantina)
+
+1. **Personalidade:** colonial, caseira, festiva. Vem do Instagram (casarão com janelas de madeira verdes, forro de madeira, telhados coloniais, faixa de chita "Tava bom, ocê veio, fico mió"), do logo (letras vinho e uma flor vermelha) e das avaliações (dona Rita atenciosa, café personalizado, limpeza impressionante).
+2. **Paleta:** cal #FAF6EF (fundo, a parede caiada), verde-janela #1F5E45 (estrutura), vinho do logo #7A1F2B (títulos), vermelho da flor #D2372F e telha #B5643C (detalhes da chita). Ação: vinho #7A1F2B com texto branco, porque o verde do WhatsApp se confundiria com o verde das janelas.
+3. **Tipografia:** Young Serif, uma serifada de letreiro antigo, nos títulos. Figtree no texto, redonda e simpática. As duas vão junto com o site.
+4. **Assinatura:** a fachada do casarão desenhada em SVG, com as janelas verdes que se abrem uma vez quando a página carrega, e uma faixa de chita (flores em CSS) separando as seções. O café vira um "cardápio da manhã" com o que os hóspedes contaram (cuscuz com ovos, bolos, frutas, tapioca).
+5. **Risco de ficar genérico:** a página padrão de pousada com foto do quarto e lista de comodidades. Para evitar: fachada colonial no lugar da foto, a dona Rita como protagonista das avaliações e a localização contada pelo que a própria pousada diz ("a poucos passos da rua da Baderna").
