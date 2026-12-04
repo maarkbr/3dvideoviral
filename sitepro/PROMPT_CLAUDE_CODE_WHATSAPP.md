@@ -1,8 +1,8 @@
-# SITEPRO — Prompt completo para o Claude Code prospectar pelo WhatsApp Web (v2)
+# SITEPRO — Prompt completo para o Claude Code prospectar pelo WhatsApp Web (v3, abordagem por curiosidade)
 
 ## Antes de colar (1 minuto)
 1. A skill precisa estar instalada em `~/.claude/skills/prospeccao` (veja os comandos de instalação do kit).
-2. Na pasta, você precisa ter `sitepro/SITEPRO_DOSSIES_E_ABORDAGENS.md`, `sitepro/SITEPRO_LEADS_NACIONAIS.csv` e `sitepro/crm/`.
+2. Na pasta, você precisa ter `sitepro/ABORDAGENS_CURIOSIDADE.md`, `sitepro/SITEPRO_DOSSIES_E_ABORDAGENS.md`, `sitepro/SITEPRO_LEADS_NACIONAIS.csv` e `sitepro/crm/`.
 3. O WhatsApp Web precisa estar aberto e logado no navegador da extensão, e o Claude Code iniciado com `claude --chrome`.
 4. **Leia a OFERTA no prompt.** Ao colar, você aprova esses preços e prazos. Se não conseguir entregar em 5 dias úteis, troque o número antes de colar.
 5. Se tiver conhecidos com loja, preencha a lista CONTATOS QUENTES. Se não tiver, apague essa parte.
@@ -45,20 +45,21 @@ Para cada lead do dossiê (N01 a N16), abra o Instagram ou a fonte e anote no CR
 a) Está ativo? Data do último post.
 b) Tem site ou loja virtual própria no link da bio? Se tiver, marque "Descartado, já tem site" e não aborde. Linktree só com WhatsApp e Instagram não conta como site.
 c) O WhatsApp comercial público (bio, botão de contato ou ficha). Se não achar, marque "Sem canal" e não aborde.
-d) UMA observação real e recente, como uma coleção, uma promoção ou o jeito que eles mostram as peças, para personalizar a mensagem do dossiê. Se ela for mais forte que a do dossiê, ajuste a mensagem 1 sem perder o estilo.
+d) As mensagens vêm de sitepro/ABORDAGENS_CURIOSIDADE.md (abordagem por curiosidade: gancho, pergunta orientada ao não e revelação). Confira a CONDIÇÃO de cada lead. Se não se confirmar, use o gancho reserva. Anote também UMA observação real e recente (coleção, promoção, jeito de mostrar as peças) para usar na revelação.
 e) Recalcule a nota 0 a 100 da skill com o que viu.
-Depois me mostre a fila final, ordenada pela nota: empresa, número, observação, as 2 mensagens que vai enviar. Eu respondo "ok" ou peço ajuste. Esse é o único ok em lote. Depois dele você envia sozinho, seguindo o ritmo.
+Depois me mostre a fila final, ordenada pela nota: empresa, número, condição confirmada (sim/não), observação, M1 e M2 que vai enviar e a revelação. Eu respondo "ok" ou peço ajuste. Esse é o único ok em lote. Depois dele você envia sozinho, seguindo o ritmo.
 
 ETAPA 3 — ENVIO (um lead por vez)
 Para cada lead da fila aprovada:
 1. Abra a conversa e confira se o nome ou o número bate com a loja.
-2. Envie a mensagem 1 e, em seguida, a mensagem 2. Saudação conforme o horário (bom dia até 12h, boa tarde até 18h).
+2. Envie a M1 e, em seguida, a M2 de sitepro/ABORDAGENS_CURIOSIDADE.md. Saudação conforme o horário (bom dia até 12h, boa tarde até 18h). Não conte o que é o gancho na abordagem. Isso fica para a revelação, depois que responderem.
 3. Confirme visualmente que saíram (tique). Sem tique, não conta.
 4. Registre no CRM (status "Abordado", hora, texto enviado).
 RITMO. No máximo 10 leads novos por dia, com 4 a 8 minutos entre um e outro, e só das 9h às 18h no horário da cidade da loja. Sábado só até 12h. Domingo nada. Não use truque para parecer humano ou para burlar o WhatsApp. O que protege o número é volume baixo, mensagem personalizada e respostas reais. Se o WhatsApp mostrar qualquer aviso de bloqueio ou restrição, pare tudo e me avise.
 
 ETAPA 4 — CONVERSAS (aqui está o dinheiro)
 Entre um envio e outro, e depois a cada 15 minutos, veja quem respondeu. Responda rápido, porque o primeiro a responder bem leva a venda. Siga a skill.
+- Se responderem ao gancho ("o que é?", "pode falar", "manda"), mande a REVELAÇÃO daquele lead. Ela precisa entregar valor de verdade. Depois siga o diagnóstico.
 - Diagnóstico antes da oferta (SPIN). Descubra como vendem hoje, o que trava, quanto tempo perdem mandando foto e preço, e se querem vender para fora da cidade. Uma pergunta por mensagem.
 - Use rótulos e espelhamento (Voss). Exemplo: "Parece que o Instagram traz cliente, mas o atendimento um a um toma o dia inteiro."
 - Quando a dor estiver clara, mostre o exemplo: "Esse é um exemplo que a SITEPRO montou pra uma loja de moda, não é cliente nosso. Dá uma olhada pelo celular https://lange-modas-demo.vercel.app/"
@@ -87,7 +88,7 @@ ETAPA 6 — ENTREGA (depois que eu confirmar o sinal)
 Monte o site na pasta clientes/NOME-DA-LOJA, usando o site de exemplo como referência visual, com as fotos e os dados que o cliente mandou. Me mostre o resultado antes de publicar. Publicação e domínio só com o meu ok.
 
 FOLLOW-UP (sem insistência)
-Quem não respondeu, volte depois de 3 a 4 dias úteis com algo novo e útil (uma ideia para o Natal, um ponto que viu no Instagram deles). Depois de 7 dias, ofereça mandar 3 ideias por escrito. Depois de 14 dias, "Vocês desistiram de ter um catálogo online este ano?" Depois disso, pare.
+Quem não respondeu, volte depois de 3 a 4 dias úteis mandando a revelação de presente, sem pedir nada ("Passando só pra te contar o que eu tinha reparado." + revelação). Depois de 7 dias, ofereça mandar 3 ideias por escrito. Depois de 14 dias, "Vocês desistiram de ter um catálogo online este ano?" Depois disso, pare.
 
 REGRAS DE TODAS AS MENSAGENS
 Curtas, de 1 a 3 linhas, naturais, sem dois-pontos, sem emoji e sem link no primeiro contato. Uma pergunta por vez. Proibido "venho por meio desta", "solução completa", "alavancar", "transformar seu negócio". Não invente cliente, portfólio, depoimento, número ou urgência. Não prometa vendas, faturamento ou Google. Não mande Pix antes do "confirmo".
