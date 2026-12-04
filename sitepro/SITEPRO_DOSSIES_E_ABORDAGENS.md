@@ -41,16 +41,16 @@ Fiquei curioso numa coisa. Hoje a cliente de atacado e a de varejo recebem o mes
 ### N02 — Boutique 10 Mais (Vitória da Conquista/BA) — 74
 - **Fato:** loja física na Av. Lauro de Freitas, 57, Centro; Instagram com cerca de 12 mil seguidores; atendimento online.
 - **Hipótese:** vende pelo direct e WhatsApp sem vitrine online com preço.
-- **Ponto real em comum:** mesma região (DDD 77).
+- **Ponto em comum:** só cite a região se o Daniel for mesmo de lá.
 - **Protótipo?** Sim. O demo da Lange Modas já serve de referência.
 
 ```
-Oi, boa tarde. Aqui é o Daniel, sou da região e trabalho com site pra loja de roupa. Vi que a 10 Mais atende online além da loja na Lauro de Freitas.
+Oi, boa tarde. Aqui é o Daniel, da SITEPRO, trabalho com site pra loja de roupa. Vi que a 10 Mais atende online além da loja na Lauro de Freitas.
 ```
 ```
 Seria absurdo eu te mostrar um exemplo de vitrine online que montei pra boutique? É rápido de ver pelo celular.
 ```
-`Técnica: semelhança (Cialdini) + pergunta orientada ao não (Voss) | Objetivo: permissão para mandar o demo | Risco: baixo`
+`Técnica: motivo específico + pergunta orientada ao não (Voss) | Objetivo: permissão para mandar o demo | Risco: baixo`
 
 ### N03 — Gesú Moda Evangélica (Goiânia/GO) — 72
 - **Fato:** loja no Mega Moda Park, Rua 13, loja 1180; a ficha diz "catálogo pelo WhatsApp" e traz o número (62) 98245-3138.
@@ -120,7 +120,7 @@ Esse envio vale pra fora de Floripa também, ou é mais pra cliente da ilha?
 ### N09 — Moça Arrumada (Vitória da Conquista/BA, cidade a confirmar) — 65
 - **Fato:** Instagram + WhatsApp (77) 99120-5271; parcela no cartão.
 ```
-Oi, tudo bem? Aqui é o Daniel, sou da região e trabalho com site pra loja de roupa. Vi que a Moça Arrumada atende pelo WhatsApp e parcela no cartão.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO, trabalho com site pra loja de roupa. Vi que a Moça Arrumada atende pelo WhatsApp e parcela no cartão.
 ```
 ```
 Posso te fazer uma pergunta rápida sobre como as clientes chegam até vocês hoje?
@@ -148,7 +148,7 @@ Hoje a venda pra fora de Pará de Minas é mais pelo Instagram ou já tem algum 
 - **Fato:** Rua Marechal Floriano, 495, Centro; calçados e roupas; WhatsApp (77) 99982-4327 (diretório antigo).
 - **Hipótese:** sem Instagram encontrado. Escopo enxuto (página com catálogo e localização).
 ```
-Oi, boa tarde. Aqui é o Daniel, sou aqui da região e trabalho com site pra loja. Vi a Costa no guia da Central da Lapa, com calçado e roupa no Centro.
+Oi, boa tarde. Aqui é o Daniel, da SITEPRO, trabalho com site pra loja. Vi a Costa no guia da Central da Lapa, com calçado e roupa no Centro.
 ```
 ```
 Vocês já mostram os produtos em algum lugar online, tipo Instagram, ou é mais na loja mesmo?
