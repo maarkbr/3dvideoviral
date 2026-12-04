@@ -4,7 +4,7 @@
 - **Ferramenta:** busca na web (trechos de resultados de Instagram, diretórios e fichas de empresa). O Instagram, o Google Maps e os sites das lojas estão **bloqueados** na rede desta sessão. Nenhum perfil foi aberto diretamente.
 - **Consequência:** cada dado abaixo é o que **a fonte dizia** na data. Número de seguidores, endereço e telefone podem estar desatualizados. Antes de cada envio é obrigatório: (1) abrir o perfil, (2) confirmar que está ativo, (3) confirmar se há site no link da bio e (4) confirmar o número. Isso leva uns 2 minutos por lead.
 - **Pontuação:** a régua da skill `/prospeccao` (0 a 100). Capacidade de contratação = **estimativa** pelo porte aparente. Nenhum faturamento é conhecido.
-- **Mensagens:** curtas, sem dois-pontos e sem emoji, como você pediu. Assinadas como Isaac, da SITEPRO. Objetivo do 1º contato = **uma resposta**, não a venda.
+- **Mensagens:** curtas, sem dois-pontos e sem emoji, como você pediu. Assinadas como Daniel, da SITEPRO. Objetivo do 1º contato = **uma resposta**, não a venda.
 
 ## Números
 | Item | Quantidade |
@@ -31,7 +31,7 @@ Descartadas e por quê: Lalinda (já tem loja virtual), By Mandy Fit (já tem si
 - **Protótipo?** Sim. É o melhor lead da lista.
 
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que vocês atendem atacado e varejo pelo WhatsApp pro Brasil todo, com um público bem grande no Instagram.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que vocês atendem atacado e varejo pelo WhatsApp pro Brasil todo, com um público bem grande no Instagram.
 ```
 ```
 Fiquei curioso numa coisa. Hoje a cliente de atacado e a de varejo recebem o mesmo catálogo, ou vocês mandam separado pra cada uma?
@@ -45,7 +45,7 @@ Fiquei curioso numa coisa. Hoje a cliente de atacado e a de varejo recebem o mes
 - **Protótipo?** Sim. O demo da Lange Modas já serve de referência.
 
 ```
-Oi, boa tarde. Aqui é o Isaac, sou da região e trabalho com site pra loja de roupa. Vi que a 10 Mais atende online além da loja na Lauro de Freitas.
+Oi, boa tarde. Aqui é o Daniel, sou da região e trabalho com site pra loja de roupa. Vi que a 10 Mais atende online além da loja na Lauro de Freitas.
 ```
 ```
 Seria absurdo eu te mostrar um exemplo de vitrine online que montei pra boutique? É rápido de ver pelo celular.
@@ -58,7 +58,7 @@ Seria absurdo eu te mostrar um exemplo de vitrine online que montei pra boutique
 - **Escopo:** catálogo digital com link único.
 
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi na ficha de vocês do Mega Moda que o catálogo é enviado pelo WhatsApp.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi na ficha de vocês do Mega Moda que o catálogo é enviado pelo WhatsApp.
 ```
 ```
 Hoje vocês mandam as fotos uma por uma ou já tem algum link que a cliente abre e escolhe sozinha?
@@ -70,7 +70,7 @@ Hoje vocês mandam as fotos uma por uma ou já tem algum link que a cliente abre
 - **Hipótese:** o cliente online não vê o estoque nem os preços sem perguntar.
 
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que a Equipage vende online pelo WhatsApp além da loja na 24 de Outubro.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que a Equipage vende online pelo WhatsApp além da loja na 24 de Outubro.
 ```
 ```
 Quem compra online costuma pedir foto e preço peça por peça, ou já chega sabendo o que quer?
@@ -84,7 +84,7 @@ Quem compra online costuma pedir foto e preço peça por peça, ou já chega sab
 ### N05 — Nana Store (Belém/PA) — 68
 - **Fato:** Rua Boaventura da Silva, 989, Umarizal; moda de 0 a 14 anos; grupo VIP e delivery.
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que a Nana Store trabalha com grupo VIP e delivery, de bebê até 14 anos.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que a Nana Store trabalha com grupo VIP e delivery, de bebê até 14 anos.
 ```
 ```
 Com tanta faixa de idade, as clientes do grupo costumam perguntar muito por tamanho disponível?
@@ -93,7 +93,7 @@ Com tanta faixa de idade, as clientes do grupo costumam perguntar muito por tama
 ### N06 — MZ Store (Porto Alegre/RS) — 66
 - **Fato:** showroom com hora marcada, malinha e compras pelo WhatsApp.
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Achei bem interessante o modelo de vocês com showroom com hora marcada e malinha.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Achei bem interessante o modelo de vocês com showroom com hora marcada e malinha.
 ```
 ```
 O agendamento do showroom hoje é todo combinado pelo WhatsApp mesmo?
@@ -102,7 +102,7 @@ O agendamento do showroom hoje é todo combinado pelo WhatsApp mesmo?
 ### N07 — Bruguelos (São Luís/MA) — 66
 - **Fato:** se apresenta como "loja online", mas a venda é pelo WhatsApp (98) 98887-1193, com delivery. Endereço na Av. Sarney Filho.
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que a Bruguelos funciona como loja online com pedido pelo WhatsApp e delivery.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que a Bruguelos funciona como loja online com pedido pelo WhatsApp e delivery.
 ```
 ```
 A cliente consegue ver os tamanhos disponíveis sozinha ou sempre precisa perguntar no Whats?
@@ -111,7 +111,7 @@ A cliente consegue ver os tamanhos disponíveis sozinha ou sempre precisa pergun
 ### N08 — Java Surf Street (Florianópolis/SC) — 66
 - **Fato:** "compre pelo WhatsApp, enviamos no mesmo dia".
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que vocês enviam no mesmo dia quem compra pelo WhatsApp, é um diferencial forte.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que vocês enviam no mesmo dia quem compra pelo WhatsApp, é um diferencial forte.
 ```
 ```
 Esse envio vale pra fora de Floripa também, ou é mais pra cliente da ilha?
@@ -120,7 +120,7 @@ Esse envio vale pra fora de Floripa também, ou é mais pra cliente da ilha?
 ### N09 — Moça Arrumada (Vitória da Conquista/BA, cidade a confirmar) — 65
 - **Fato:** Instagram + WhatsApp (77) 99120-5271; parcela no cartão.
 ```
-Oi, tudo bem? Aqui é o Isaac, sou da região e trabalho com site pra loja de roupa. Vi que a Moça Arrumada atende pelo WhatsApp e parcela no cartão.
+Oi, tudo bem? Aqui é o Daniel, sou da região e trabalho com site pra loja de roupa. Vi que a Moça Arrumada atende pelo WhatsApp e parcela no cartão.
 ```
 ```
 Posso te fazer uma pergunta rápida sobre como as clientes chegam até vocês hoje?
@@ -129,7 +129,7 @@ Posso te fazer uma pergunta rápida sobre como as clientes chegam até vocês ho
 ### N10 — Bianca Paula Moda Evangélica (Fortaleza/CE) — 64
 - Antes de abordar, ache o Instagram e o WhatsApp (a ficha tem, mas eles não vieram no trecho da busca).
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que a loja de vocês fica no Polo de Modas do Jóquei Clube.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que a loja de vocês fica no Polo de Modas do Jóquei Clube.
 ```
 ```
 Vocês atendem muita cliente de fora de Fortaleza ou é mais quem vai até o polo?
@@ -138,7 +138,7 @@ Vocês atendem muita cliente de fora de Fortaleza ou é mais quem vai até o pol
 ### N11 — My Fitness (Pará de Minas/MG) — 62
 - Confecção própria de fitness, atende online pelo WhatsApp. Ache o perfil antes.
 ```
-Oi, tudo bem? Aqui é o Isaac, da SITEPRO. Vi que vocês fabricam a própria linha fitness e atendem online.
+Oi, tudo bem? Aqui é o Daniel, da SITEPRO. Vi que vocês fabricam a própria linha fitness e atendem online.
 ```
 ```
 Hoje a venda pra fora de Pará de Minas é mais pelo Instagram ou já tem algum outro canal?
@@ -148,7 +148,7 @@ Hoje a venda pra fora de Pará de Minas é mais pelo Instagram ou já tem algum 
 - **Fato:** Rua Marechal Floriano, 495, Centro; calçados e roupas; WhatsApp (77) 99982-4327 (diretório antigo).
 - **Hipótese:** sem Instagram encontrado. Escopo enxuto (página com catálogo e localização).
 ```
-Oi, boa tarde. Aqui é o Isaac, sou aqui da região e trabalho com site pra loja. Vi a Costa no guia da Central da Lapa, com calçado e roupa no Centro.
+Oi, boa tarde. Aqui é o Daniel, sou aqui da região e trabalho com site pra loja. Vi a Costa no guia da Central da Lapa, com calçado e roupa no Centro.
 ```
 ```
 Vocês já mostram os produtos em algum lugar online, tipo Instagram, ou é mais na loja mesmo?
