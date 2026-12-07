@@ -1,0 +1,262 @@
+[
+ {
+  "palavra": "presente de natal",
+  "resposta": {
+   "data": {
+    "ad_library_main": {
+     "search_results_connection": {
+      "edges": [
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000001",
+           "collation_count": 9,
+           "page_name": "Casa Brasa Store",
+           "is_active": true,
+           "start_date": 1794268800,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "🔥 Churrasco na air fryer sem fumaça! Suporte de espetinhos inox. ✅ Pronta entrega ✅ Enviado de SP pelos Correios ✅ Chega antes do Natal. Presente perfeito pro amigo secreto!"
+            },
+            "title": "Suporte Espetinho Air Fryer",
+            "link_url": "https://casabrasa.example.com.br/products/suporte-espetinho?utm_source=fb",
+            "page_name": "Casa Brasa Store",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000002",
+           "collation_count": 4,
+           "page_name": "Casa Brasa Store",
+           "is_active": true,
+           "start_date": 1794960000,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Presente de Natal pra quem ama churrasco 🎁 Suporte giratório de espetos. Frete grátis, envio imediato em 24h. Últimas unidades!"
+            },
+            "title": "Suporte Espetinho Air Fryer",
+            "link_url": "https://casabrasa.example.com.br/products/suporte-espetinho",
+            "page_name": "Casa Brasa Store",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000003",
+           "collation_count": 2,
+           "page_name": "Casa Brasa Store",
+           "is_active": true,
+           "start_date": 1795305600,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Kit 6 forminhas de silicone para air fryer. Sem sujeira! Estoque no Brasil, envio nacional via Sedex."
+            },
+            "title": "Forminhas Silicone Air Fryer",
+            "link_url": "https://casabrasa.example.com.br/products/forminhas",
+            "page_name": "Casa Brasa Store",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000004",
+           "collation_count": 6,
+           "page_name": "Lumi Mundo",
+           "is_active": true,
+           "start_date": 1793491200,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Luminária Lua 3D 16 cores 🌙 O presente de Natal mais lindo! Entrega em 20 a 40 dias. Importado da China."
+            },
+            "title": "Luminária Lua 3D",
+            "link_url": "https://lumimundo.example.com/lua-3d",
+            "page_name": "Lumi Mundo",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000005",
+           "collation_count": 1,
+           "page_name": "Ofertas da Ceia",
+           "is_active": true,
+           "start_date": 1795564800,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Natal 2026: mini projetor portátil 4K com 60% OFF. Corra, estoque limitado!"
+            },
+            "title": "Mini Projetor",
+            "link_url": "https://ofertasdaceia.example.com/projetor",
+            "page_name": "Ofertas da Ceia",
+            "cards": []
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "palavra": "envio imediato",
+  "resposta": {
+   "data": {
+    "ad_library_main": {
+     "search_results_connection": {
+      "edges": [
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000006",
+           "collation_count": 3,
+           "page_name": "Mimos de Natal BR",
+           "is_active": true,
+           "start_date": 1794700800,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Caneca térmica personalizada com nome 🎄 Presente de amigo secreto. Produção em 2 dias e postagem pelos Correios. Sem taxas!"
+            },
+            "title": "Caneca Térmica Personalizada",
+            "link_url": "https://mimosbr.example.com.br/caneca-termica",
+            "page_name": "Mimos de Natal BR",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000007",
+           "collation_count": 5,
+           "page_name": "Mimos de Natal BR",
+           "is_active": true,
+           "start_date": 1795824000,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Garrafa térmica com display de temperatura. Pronta entrega, Full no Mercado Livre, chega em 2 dias."
+            },
+            "title": "Garrafa Térmica Inteligente",
+            "link_url": "https://mimosbr.example.com.br/garrafa-led",
+            "page_name": "Mimos de Natal BR",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000008",
+           "collation_count": 1,
+           "page_name": "Achadinhos Kids",
+           "is_active": true,
+           "start_date": 1796342400,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Massinha de modelar com 24 cores. Presente para crianças neste Natal!"
+            },
+            "title": "Massinha 24 Cores",
+            "link_url": "https://achadinhoskids.example.com/massinha",
+            "page_name": "Achadinhos Kids",
+            "cards": []
+           }
+          }
+         ]
+        }
+       },
+       {
+        "node": {
+         "collated_results": [
+          {
+           "ad_archive_id": "900000000000009",
+           "collation_count": 1,
+           "page_name": "Pet Feliz Store",
+           "is_active": true,
+           "start_date": 1795132800,
+           "publisher_platform": [
+            "FACEBOOK",
+            "INSTAGRAM"
+           ],
+           "snapshot": {
+            "body": {
+             "text": "Cama pet aquecida. Frete grátis."
+            },
+            "title": "Cama Pet",
+            "link_url": "https://petfeliz.example.com/cama",
+            "page_name": "Pet Feliz Store",
+            "cards": []
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+]

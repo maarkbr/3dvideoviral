@@ -1,0 +1,98 @@
+{
+ "hashtags": [
+  {
+   "data": {
+    "list": [
+     {
+      "hashtag_name": "natal",
+      "publish_cnt": 182000,
+      "video_views": 950000000,
+      "rank": 1
+     },
+     {
+      "hashtag_name": "presentedenatal",
+      "publish_cnt": 41000,
+      "video_views": 210000000,
+      "rank": 4
+     },
+     {
+      "hashtag_name": "achadinhosdenatal",
+      "publish_cnt": 12500,
+      "video_views": 88000000,
+      "rank": 9
+     },
+     {
+      "hashtag_name": "airfryer",
+      "publish_cnt": 96000,
+      "video_views": 430000000,
+      "rank": 3
+     },
+     {
+      "hashtag_name": "tiktokmademebuyit",
+      "publish_cnt": 300000,
+      "video_views": 1200000000,
+      "rank": 2
+     }
+    ]
+   }
+  }
+ ],
+ "videos": [
+  {
+   "itemList": [
+    {
+     "id": "7400000000000000001",
+     "desc": "Churrasco na air fryer com esse suporte de espetinho 🔥 #airfryer #achadinhos",
+     "author": {
+      "uniqueId": "cozinhaexemplo"
+     },
+     "stats": {
+      "playCount": 2400000,
+      "diggCount": 180000,
+      "commentCount": 3200,
+      "shareCount": 15000
+     }
+    },
+    {
+     "id": "7400000000000000002",
+     "desc": "Presente de natal barato: caneca térmica personalizada #presentedenatal",
+     "author": {
+      "uniqueId": "mimosexemplo"
+     },
+     "stats": {
+      "playCount": 890000,
+      "diggCount": 61000,
+      "commentCount": 900,
+      "shareCount": 7000
+     }
+    },
+    {
+     "id": "7400000000000000003",
+     "desc": "Espetinho na air fryer fica perfeito 😍 suporte inox #airfryer",
+     "author": {
+      "uniqueId": "receitasexemplo"
+     },
+     "stats": {
+      "playCount": 1300000,
+      "diggCount": 95000,
+      "commentCount": 1800,
+      "shareCount": 9000
+     }
+    },
+    {
+     "id": "7400000000000000004",
+     "desc": "Luminária lua decoração quarto #tiktokmademebuyit",
+     "author": {
+      "uniqueId": "decorexemplo"
+     },
+     "stats": {
+      "playCount": 450000,
+      "diggCount": 20000,
+      "commentCount": 300,
+      "shareCount": 1200
+     }
+    }
+   ]
+  }
+ ]
+}
